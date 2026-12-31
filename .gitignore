@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.log
+*.zip
+captures/
+generated/references/
+generated/assets/tank_frame_*.urdf
+南化实景细节/

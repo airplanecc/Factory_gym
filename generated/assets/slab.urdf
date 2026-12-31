@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="slab">
+  <link name="base">
+    <inertial>
+      <mass value="0.01" />
+      <inertia ixx="0.00001" iyy="0.00001" izz="0.00001" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="floor">
+      <origin xyz="0 0 -0.2" rpy="0 0 0" />
+      <geometry>
+        <box size="140 123 0.4" />
+      </geometry>
+      <material name="floor_paint">
+        <color rgba="0.53 0.52 0.47 1" />
+      </material>
+    </visual>
+    <collision name="floor">
+      <origin xyz="0 0 -0.2" rpy="0 0 0" />
+      <geometry>
+        <box size="140 123 0.4" />
+      </geometry>
+    </collision>
+  </link>
+</robot>

@@ -1,0 +1,192 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="device_26">
+  <link name="base">
+    <inertial>
+      <mass value="0.01" />
+      <inertia ixx="0.00001" iyy="0.00001" izz="0.00001" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="shell">
+      <origin xyz="2.38 0 2.65" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="1.55" />
+      </geometry>
+      <material name="shell_paint">
+        <color rgba="0.64 0.68 0.68 1" />
+      </material>
+    </visual>
+    <collision name="shell">
+      <origin xyz="2.38 0 2.65" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="1.55" />
+      </geometry>
+    </collision>
+    <visual name="column_-1">
+      <origin xyz="0.72 -1.15 1.5" rpy="0 0 0" />
+      <geometry>
+        <box size="0.22 0.22 3" />
+      </geometry>
+      <material name="column_-1_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="column_-1">
+      <origin xyz="0.72 -1.15 1.5" rpy="0 0 0" />
+      <geometry>
+        <box size="0.22 0.22 3" />
+      </geometry>
+    </collision>
+    <visual name="foot_-1">
+      <origin xyz="0.72 -1.15 0.08" rpy="0 0 0" />
+      <geometry>
+        <box size="0.47 0.47 0.16" />
+      </geometry>
+      <material name="foot_-1_paint">
+        <color rgba="0.53 0.52 0.47 1" />
+      </material>
+    </visual>
+    <collision name="foot_-1">
+      <origin xyz="0.72 -1.15 0.08" rpy="0 0 0" />
+      <geometry>
+        <box size="0.47 0.47 0.16" />
+      </geometry>
+    </collision>
+    <visual name="brace_-1">
+      <origin xyz="0.74 -0.66 1.1" rpy="0 0 0" />
+      <geometry>
+        <box size="0.13 0.13 1.42" />
+      </geometry>
+      <material name="brace_-1_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <visual name="flange_-1">
+      <origin xyz="0.41 -0.94 0.59" rpy="-1.5707963 0 0" />
+      <geometry>
+        <cylinder radius="0.155" length="0.055" />
+      </geometry>
+      <material name="flange_-1_paint">
+        <color rgba="0.28 0.36 0.39 1" />
+      </material>
+    </visual>
+    <collision name="flange_-1">
+      <origin xyz="0.41 -0.94 0.59" rpy="-1.5707963 0 0" />
+      <geometry>
+        <cylinder radius="0.155" length="0.055" />
+      </geometry>
+    </collision>
+    <visual name="column_1">
+      <origin xyz="0.72 1.15 1.5" rpy="0 0 0" />
+      <geometry>
+        <box size="0.22 0.22 3" />
+      </geometry>
+      <material name="column_1_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="column_1">
+      <origin xyz="0.72 1.15 1.5" rpy="0 0 0" />
+      <geometry>
+        <box size="0.22 0.22 3" />
+      </geometry>
+    </collision>
+    <visual name="foot_1">
+      <origin xyz="0.72 1.15 0.08" rpy="0 0 0" />
+      <geometry>
+        <box size="0.47 0.47 0.16" />
+      </geometry>
+      <material name="foot_1_paint">
+        <color rgba="0.53 0.52 0.47 1" />
+      </material>
+    </visual>
+    <collision name="foot_1">
+      <origin xyz="0.72 1.15 0.08" rpy="0 0 0" />
+      <geometry>
+        <box size="0.47 0.47 0.16" />
+      </geometry>
+    </collision>
+    <visual name="brace_1">
+      <origin xyz="0.74 0.66 1.1" rpy="0 0 0" />
+      <geometry>
+        <box size="0.13 0.13 1.42" />
+      </geometry>
+      <material name="brace_1_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <visual name="flange_1">
+      <origin xyz="0.41 0.94 0.59" rpy="-1.5707963 0 0" />
+      <geometry>
+        <cylinder radius="0.155" length="0.055" />
+      </geometry>
+      <material name="flange_1_paint">
+        <color rgba="0.28 0.36 0.39 1" />
+      </material>
+    </visual>
+    <collision name="flange_1">
+      <origin xyz="0.41 0.94 0.59" rpy="-1.5707963 0 0" />
+      <geometry>
+        <cylinder radius="0.155" length="0.055" />
+      </geometry>
+    </collision>
+    <visual name="beam_0.61">
+      <origin xyz="0.71 0 0.61" rpy="0 0 0" />
+      <geometry>
+        <box size="0.16 2.52 0.18" />
+      </geometry>
+      <material name="beam_0.61_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="beam_0.61">
+      <origin xyz="0.71 0 0.61" rpy="0 0 0" />
+      <geometry>
+        <box size="0.16 2.52 0.18" />
+      </geometry>
+    </collision>
+    <visual name="beam_1.55">
+      <origin xyz="0.71 0 1.55" rpy="0 0 0" />
+      <geometry>
+        <box size="0.16 2.52 0.18" />
+      </geometry>
+      <material name="beam_1.55_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="beam_1.55">
+      <origin xyz="0.71 0 1.55" rpy="0 0 0" />
+      <geometry>
+        <box size="0.16 2.52 0.18" />
+      </geometry>
+    </collision>
+    <visual name="beam_2.65">
+      <origin xyz="0.71 0 2.65" rpy="0 0 0" />
+      <geometry>
+        <box size="0.16 2.52 0.18" />
+      </geometry>
+      <material name="beam_2.65_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="beam_2.65">
+      <origin xyz="0.71 0 2.65" rpy="0 0 0" />
+      <geometry>
+        <box size="0.16 2.52 0.18" />
+      </geometry>
+    </collision>
+    <visual name="pipe">
+      <origin xyz="0.41 0 0.59" rpy="-1.5707963 0 0" />
+      <geometry>
+        <cylinder radius="0.12" length="2.46" />
+      </geometry>
+      <material name="pipe_paint">
+        <color rgba="0.64 0.68 0.68 1" />
+      </material>
+    </visual>
+    <collision name="pipe">
+      <origin xyz="0.41 0 0.59" rpy="-1.5707963 0 0" />
+      <geometry>
+        <cylinder radius="0.12" length="2.46" />
+      </geometry>
+    </collision>
+  </link>
+</robot>

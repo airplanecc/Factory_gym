@@ -1,0 +1,204 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="device_9">
+  <link name="base">
+    <inertial>
+      <mass value="0.01" />
+      <inertia ixx="0.00001" iyy="0.00001" izz="0.00001" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="cabinet">
+      <origin xyz="0.38 0 1.21" rpy="0 0 0" />
+      <geometry>
+        <box size="0.32 0.98 1.25" />
+      </geometry>
+      <material name="cabinet_paint">
+        <color rgba="0.68 0.65 0.52 1" />
+      </material>
+    </visual>
+    <collision name="cabinet">
+      <origin xyz="0.38 0 1.21" rpy="0 0 0" />
+      <geometry>
+        <box size="0.32 0.98 1.25" />
+      </geometry>
+    </collision>
+    <visual name="door">
+      <origin xyz="0.202 0 1.21" rpy="0 0 0" />
+      <geometry>
+        <box size="0.035 0.87 1.14" />
+      </geometry>
+      <material name="door_paint">
+        <color rgba="0.71 0.7 0.58 1" />
+      </material>
+    </visual>
+    <collision name="door">
+      <origin xyz="0.202 0 1.21" rpy="0 0 0" />
+      <geometry>
+        <box size="0.035 0.87 1.14" />
+      </geometry>
+    </collision>
+    <visual name="readout">
+      <origin xyz="0.174 0 1.55" rpy="0 0 0" />
+      <geometry>
+        <box size="0.025 0.3 0.18" />
+      </geometry>
+      <material name="readout_paint">
+        <color rgba="0.28 0.36 0.39 1" />
+      </material>
+    </visual>
+    <collision name="readout">
+      <origin xyz="0.174 0 1.55" rpy="0 0 0" />
+      <geometry>
+        <box size="0.025 0.3 0.18" />
+      </geometry>
+    </collision>
+    <visual name="readout_frame">
+      <origin xyz="0.19 0 1.55" rpy="0 0 0" />
+      <geometry>
+        <box size="0.014 0.34 0.21" />
+      </geometry>
+      <material name="readout_frame_paint">
+        <color rgba="0.64 0.68 0.68 1" />
+      </material>
+    </visual>
+    <visual name="door_handle">
+      <origin xyz="0.16 -0.37 1.16" rpy="0 0 0" />
+      <geometry>
+        <box size="0.04 0.04 0.2" />
+      </geometry>
+      <material name="door_handle_paint">
+        <color rgba="0.28 0.36 0.39 1" />
+      </material>
+    </visual>
+    <visual name="nameplate">
+      <origin xyz="0.179 0 1.73" rpy="0 0 0" />
+      <geometry>
+        <box size="0.009 0.25 0.049" />
+      </geometry>
+      <material name="nameplate_paint">
+        <color rgba="0.64 0.68 0.68 1" />
+      </material>
+    </visual>
+    <visual name="button_0">
+      <origin xyz="0.168 -0.18 0.99" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.029" length="0.026" />
+      </geometry>
+      <material name="button_0_paint">
+        <color rgba="0.63 0.1 0.07 1" />
+      </material>
+    </visual>
+    <visual name="button_1">
+      <origin xyz="0.168 0 0.99" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.029" length="0.026" />
+      </geometry>
+      <material name="button_1_paint">
+        <color rgba="0.14 0.35 0.25 1" />
+      </material>
+    </visual>
+    <visual name="button_2">
+      <origin xyz="0.168 0.18 0.99" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.029" length="0.026" />
+      </geometry>
+      <material name="button_2_paint">
+        <color rgba="0.14 0.35 0.25 1" />
+      </material>
+    </visual>
+    <visual name="leg_-1">
+      <origin xyz="0.4 -0.32 0.35" rpy="0 0 0" />
+      <geometry>
+        <box size="0.17 0.15 0.7" />
+      </geometry>
+      <material name="leg_-1_paint">
+        <color rgba="0.28 0.36 0.39 1" />
+      </material>
+    </visual>
+    <collision name="leg_-1">
+      <origin xyz="0.4 -0.32 0.35" rpy="0 0 0" />
+      <geometry>
+        <box size="0.17 0.15 0.7" />
+      </geometry>
+    </collision>
+    <visual name="baseplate_-1">
+      <origin xyz="0.4 -0.32 0.035" rpy="0 0 0" />
+      <geometry>
+        <box size="0.34 0.25 0.07" />
+      </geometry>
+      <material name="baseplate_-1_paint">
+        <color rgba="0.53 0.52 0.47 1" />
+      </material>
+    </visual>
+    <collision name="baseplate_-1">
+      <origin xyz="0.4 -0.32 0.035" rpy="0 0 0" />
+      <geometry>
+        <box size="0.34 0.25 0.07" />
+      </geometry>
+    </collision>
+    <visual name="hinge_-1_0.88">
+      <origin xyz="0.2 -0.45 0.88" rpy="0 0 0" />
+      <geometry>
+        <box size="0.06 0.044 0.092" />
+      </geometry>
+      <material name="hinge_-1_0.88_paint">
+        <color rgba="0.28 0.36 0.39 1" />
+      </material>
+    </visual>
+    <visual name="hinge_-1_1.58">
+      <origin xyz="0.2 -0.45 1.58" rpy="0 0 0" />
+      <geometry>
+        <box size="0.06 0.044 0.092" />
+      </geometry>
+      <material name="hinge_-1_1.58_paint">
+        <color rgba="0.28 0.36 0.39 1" />
+      </material>
+    </visual>
+    <visual name="leg_1">
+      <origin xyz="0.4 0.32 0.35" rpy="0 0 0" />
+      <geometry>
+        <box size="0.17 0.15 0.7" />
+      </geometry>
+      <material name="leg_1_paint">
+        <color rgba="0.28 0.36 0.39 1" />
+      </material>
+    </visual>
+    <collision name="leg_1">
+      <origin xyz="0.4 0.32 0.35" rpy="0 0 0" />
+      <geometry>
+        <box size="0.17 0.15 0.7" />
+      </geometry>
+    </collision>
+    <visual name="baseplate_1">
+      <origin xyz="0.4 0.32 0.035" rpy="0 0 0" />
+      <geometry>
+        <box size="0.34 0.25 0.07" />
+      </geometry>
+      <material name="baseplate_1_paint">
+        <color rgba="0.53 0.52 0.47 1" />
+      </material>
+    </visual>
+    <collision name="baseplate_1">
+      <origin xyz="0.4 0.32 0.035" rpy="0 0 0" />
+      <geometry>
+        <box size="0.34 0.25 0.07" />
+      </geometry>
+    </collision>
+    <visual name="hinge_1_0.88">
+      <origin xyz="0.2 0.45 0.88" rpy="0 0 0" />
+      <geometry>
+        <box size="0.06 0.044 0.092" />
+      </geometry>
+      <material name="hinge_1_0.88_paint">
+        <color rgba="0.28 0.36 0.39 1" />
+      </material>
+    </visual>
+    <visual name="hinge_1_1.58">
+      <origin xyz="0.2 0.45 1.58" rpy="0 0 0" />
+      <geometry>
+        <box size="0.06 0.044 0.092" />
+      </geometry>
+      <material name="hinge_1_1.58_paint">
+        <color rgba="0.28 0.36 0.39 1" />
+      </material>
+    </visual>
+  </link>
+</robot>

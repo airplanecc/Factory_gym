@@ -1,0 +1,819 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="exchanger_shed">
+  <link name="base">
+    <inertial>
+      <mass value="0.01" />
+      <inertia ixx="0.00001" iyy="0.00001" izz="0.00001" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="column0_-1">
+      <origin xyz="-1.65 -3.5 2.56" rpy="0 0 0" />
+      <geometry>
+        <box size="0.21 0.22 5.12" />
+      </geometry>
+      <material name="column0_-1_paint">
+        <color rgba="0.12 0.53 0.58 1" />
+      </material>
+    </visual>
+    <collision name="column0_-1">
+      <origin xyz="-1.65 -3.5 2.56" rpy="0 0 0" />
+      <geometry>
+        <box size="0.21 0.22 5.12" />
+      </geometry>
+    </collision>
+    <visual name="foot0_-1">
+      <origin xyz="-1.65 -3.5 0.155" rpy="0 0 0" />
+      <geometry>
+        <box size="0.46 0.46 0.31" />
+      </geometry>
+      <material name="foot0_-1_paint">
+        <color rgba="0.53 0.52 0.47 1" />
+      </material>
+    </visual>
+    <collision name="foot0_-1">
+      <origin xyz="-1.65 -3.5 0.155" rpy="0 0 0" />
+      <geometry>
+        <box size="0.46 0.46 0.31" />
+      </geometry>
+    </collision>
+    <visual name="rafter0_-1">
+      <origin xyz="-1.65 -1.75 5.26" rpy="0.14 0 0" />
+      <geometry>
+        <box size="0.18 3.66 0.22" />
+      </geometry>
+      <material name="rafter0_-1_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="rafter0_-1">
+      <origin xyz="-1.65 -1.75 5.26" rpy="0.14 0 0" />
+      <geometry>
+        <box size="0.18 3.66 0.22" />
+      </geometry>
+    </collision>
+    <visual name="column0_1">
+      <origin xyz="-1.65 3.5 2.56" rpy="0 0 0" />
+      <geometry>
+        <box size="0.21 0.22 5.12" />
+      </geometry>
+      <material name="column0_1_paint">
+        <color rgba="0.12 0.53 0.58 1" />
+      </material>
+    </visual>
+    <collision name="column0_1">
+      <origin xyz="-1.65 3.5 2.56" rpy="0 0 0" />
+      <geometry>
+        <box size="0.21 0.22 5.12" />
+      </geometry>
+    </collision>
+    <visual name="foot0_1">
+      <origin xyz="-1.65 3.5 0.155" rpy="0 0 0" />
+      <geometry>
+        <box size="0.46 0.46 0.31" />
+      </geometry>
+      <material name="foot0_1_paint">
+        <color rgba="0.53 0.52 0.47 1" />
+      </material>
+    </visual>
+    <collision name="foot0_1">
+      <origin xyz="-1.65 3.5 0.155" rpy="0 0 0" />
+      <geometry>
+        <box size="0.46 0.46 0.31" />
+      </geometry>
+    </collision>
+    <visual name="rafter0_1">
+      <origin xyz="-1.65 1.75 5.26" rpy="-0.14 0 0" />
+      <geometry>
+        <box size="0.18 3.66 0.22" />
+      </geometry>
+      <material name="rafter0_1_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="rafter0_1">
+      <origin xyz="-1.65 1.75 5.26" rpy="-0.14 0 0" />
+      <geometry>
+        <box size="0.18 3.66 0.22" />
+      </geometry>
+    </collision>
+    <visual name="tie0_3.43">
+      <origin xyz="-1.65 0 3.43" rpy="0 0 0" />
+      <geometry>
+        <box size="0.12 7 0.11" />
+      </geometry>
+      <material name="tie0_3.43_paint">
+        <color rgba="0.12 0.53 0.58 1" />
+      </material>
+    </visual>
+    <collision name="tie0_3.43">
+      <origin xyz="-1.65 0 3.43" rpy="0 0 0" />
+      <geometry>
+        <box size="0.12 7 0.11" />
+      </geometry>
+    </collision>
+    <visual name="tie0_4.27">
+      <origin xyz="-1.65 0 4.27" rpy="0 0 0" />
+      <geometry>
+        <box size="0.12 7 0.11" />
+      </geometry>
+      <material name="tie0_4.27_paint">
+        <color rgba="0.12 0.53 0.58 1" />
+      </material>
+    </visual>
+    <collision name="tie0_4.27">
+      <origin xyz="-1.65 0 4.27" rpy="0 0 0" />
+      <geometry>
+        <box size="0.12 7 0.11" />
+      </geometry>
+    </collision>
+    <visual name="tie0_4.98">
+      <origin xyz="-1.65 0 4.98" rpy="0 0 0" />
+      <geometry>
+        <box size="0.12 7 0.11" />
+      </geometry>
+      <material name="tie0_4.98_paint">
+        <color rgba="0.12 0.53 0.58 1" />
+      </material>
+    </visual>
+    <collision name="tie0_4.98">
+      <origin xyz="-1.65 0 4.98" rpy="0 0 0" />
+      <geometry>
+        <box size="0.12 7 0.11" />
+      </geometry>
+    </collision>
+    <visual name="column1_-1">
+      <origin xyz="2.2 -3.5 2.56" rpy="0 0 0" />
+      <geometry>
+        <box size="0.21 0.22 5.12" />
+      </geometry>
+      <material name="column1_-1_paint">
+        <color rgba="0.12 0.53 0.58 1" />
+      </material>
+    </visual>
+    <collision name="column1_-1">
+      <origin xyz="2.2 -3.5 2.56" rpy="0 0 0" />
+      <geometry>
+        <box size="0.21 0.22 5.12" />
+      </geometry>
+    </collision>
+    <visual name="foot1_-1">
+      <origin xyz="2.2 -3.5 0.155" rpy="0 0 0" />
+      <geometry>
+        <box size="0.46 0.46 0.31" />
+      </geometry>
+      <material name="foot1_-1_paint">
+        <color rgba="0.53 0.52 0.47 1" />
+      </material>
+    </visual>
+    <collision name="foot1_-1">
+      <origin xyz="2.2 -3.5 0.155" rpy="0 0 0" />
+      <geometry>
+        <box size="0.46 0.46 0.31" />
+      </geometry>
+    </collision>
+    <visual name="rafter1_-1">
+      <origin xyz="2.2 -1.75 5.26" rpy="0.14 0 0" />
+      <geometry>
+        <box size="0.18 3.66 0.22" />
+      </geometry>
+      <material name="rafter1_-1_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="rafter1_-1">
+      <origin xyz="2.2 -1.75 5.26" rpy="0.14 0 0" />
+      <geometry>
+        <box size="0.18 3.66 0.22" />
+      </geometry>
+    </collision>
+    <visual name="column1_1">
+      <origin xyz="2.2 3.5 2.56" rpy="0 0 0" />
+      <geometry>
+        <box size="0.21 0.22 5.12" />
+      </geometry>
+      <material name="column1_1_paint">
+        <color rgba="0.12 0.53 0.58 1" />
+      </material>
+    </visual>
+    <collision name="column1_1">
+      <origin xyz="2.2 3.5 2.56" rpy="0 0 0" />
+      <geometry>
+        <box size="0.21 0.22 5.12" />
+      </geometry>
+    </collision>
+    <visual name="foot1_1">
+      <origin xyz="2.2 3.5 0.155" rpy="0 0 0" />
+      <geometry>
+        <box size="0.46 0.46 0.31" />
+      </geometry>
+      <material name="foot1_1_paint">
+        <color rgba="0.53 0.52 0.47 1" />
+      </material>
+    </visual>
+    <collision name="foot1_1">
+      <origin xyz="2.2 3.5 0.155" rpy="0 0 0" />
+      <geometry>
+        <box size="0.46 0.46 0.31" />
+      </geometry>
+    </collision>
+    <visual name="rafter1_1">
+      <origin xyz="2.2 1.75 5.26" rpy="-0.14 0 0" />
+      <geometry>
+        <box size="0.18 3.66 0.22" />
+      </geometry>
+      <material name="rafter1_1_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="rafter1_1">
+      <origin xyz="2.2 1.75 5.26" rpy="-0.14 0 0" />
+      <geometry>
+        <box size="0.18 3.66 0.22" />
+      </geometry>
+    </collision>
+    <visual name="tie1_3.43">
+      <origin xyz="2.2 0 3.43" rpy="0 0 0" />
+      <geometry>
+        <box size="0.12 7 0.11" />
+      </geometry>
+      <material name="tie1_3.43_paint">
+        <color rgba="0.12 0.53 0.58 1" />
+      </material>
+    </visual>
+    <collision name="tie1_3.43">
+      <origin xyz="2.2 0 3.43" rpy="0 0 0" />
+      <geometry>
+        <box size="0.12 7 0.11" />
+      </geometry>
+    </collision>
+    <visual name="tie1_4.27">
+      <origin xyz="2.2 0 4.27" rpy="0 0 0" />
+      <geometry>
+        <box size="0.12 7 0.11" />
+      </geometry>
+      <material name="tie1_4.27_paint">
+        <color rgba="0.12 0.53 0.58 1" />
+      </material>
+    </visual>
+    <collision name="tie1_4.27">
+      <origin xyz="2.2 0 4.27" rpy="0 0 0" />
+      <geometry>
+        <box size="0.12 7 0.11" />
+      </geometry>
+    </collision>
+    <visual name="tie1_4.98">
+      <origin xyz="2.2 0 4.98" rpy="0 0 0" />
+      <geometry>
+        <box size="0.12 7 0.11" />
+      </geometry>
+      <material name="tie1_4.98_paint">
+        <color rgba="0.12 0.53 0.58 1" />
+      </material>
+    </visual>
+    <collision name="tie1_4.98">
+      <origin xyz="2.2 0 4.98" rpy="0 0 0" />
+      <geometry>
+        <box size="0.12 7 0.11" />
+      </geometry>
+    </collision>
+    <visual name="column2_-1">
+      <origin xyz="6.05 -3.5 2.56" rpy="0 0 0" />
+      <geometry>
+        <box size="0.21 0.22 5.12" />
+      </geometry>
+      <material name="column2_-1_paint">
+        <color rgba="0.12 0.53 0.58 1" />
+      </material>
+    </visual>
+    <collision name="column2_-1">
+      <origin xyz="6.05 -3.5 2.56" rpy="0 0 0" />
+      <geometry>
+        <box size="0.21 0.22 5.12" />
+      </geometry>
+    </collision>
+    <visual name="foot2_-1">
+      <origin xyz="6.05 -3.5 0.155" rpy="0 0 0" />
+      <geometry>
+        <box size="0.46 0.46 0.31" />
+      </geometry>
+      <material name="foot2_-1_paint">
+        <color rgba="0.53 0.52 0.47 1" />
+      </material>
+    </visual>
+    <collision name="foot2_-1">
+      <origin xyz="6.05 -3.5 0.155" rpy="0 0 0" />
+      <geometry>
+        <box size="0.46 0.46 0.31" />
+      </geometry>
+    </collision>
+    <visual name="rafter2_-1">
+      <origin xyz="6.05 -1.75 5.26" rpy="0.14 0 0" />
+      <geometry>
+        <box size="0.18 3.66 0.22" />
+      </geometry>
+      <material name="rafter2_-1_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="rafter2_-1">
+      <origin xyz="6.05 -1.75 5.26" rpy="0.14 0 0" />
+      <geometry>
+        <box size="0.18 3.66 0.22" />
+      </geometry>
+    </collision>
+    <visual name="column2_1">
+      <origin xyz="6.05 3.5 2.56" rpy="0 0 0" />
+      <geometry>
+        <box size="0.21 0.22 5.12" />
+      </geometry>
+      <material name="column2_1_paint">
+        <color rgba="0.12 0.53 0.58 1" />
+      </material>
+    </visual>
+    <collision name="column2_1">
+      <origin xyz="6.05 3.5 2.56" rpy="0 0 0" />
+      <geometry>
+        <box size="0.21 0.22 5.12" />
+      </geometry>
+    </collision>
+    <visual name="foot2_1">
+      <origin xyz="6.05 3.5 0.155" rpy="0 0 0" />
+      <geometry>
+        <box size="0.46 0.46 0.31" />
+      </geometry>
+      <material name="foot2_1_paint">
+        <color rgba="0.53 0.52 0.47 1" />
+      </material>
+    </visual>
+    <collision name="foot2_1">
+      <origin xyz="6.05 3.5 0.155" rpy="0 0 0" />
+      <geometry>
+        <box size="0.46 0.46 0.31" />
+      </geometry>
+    </collision>
+    <visual name="rafter2_1">
+      <origin xyz="6.05 1.75 5.26" rpy="-0.14 0 0" />
+      <geometry>
+        <box size="0.18 3.66 0.22" />
+      </geometry>
+      <material name="rafter2_1_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="rafter2_1">
+      <origin xyz="6.05 1.75 5.26" rpy="-0.14 0 0" />
+      <geometry>
+        <box size="0.18 3.66 0.22" />
+      </geometry>
+    </collision>
+    <visual name="tie2_3.43">
+      <origin xyz="6.05 0 3.43" rpy="0 0 0" />
+      <geometry>
+        <box size="0.12 7 0.11" />
+      </geometry>
+      <material name="tie2_3.43_paint">
+        <color rgba="0.12 0.53 0.58 1" />
+      </material>
+    </visual>
+    <collision name="tie2_3.43">
+      <origin xyz="6.05 0 3.43" rpy="0 0 0" />
+      <geometry>
+        <box size="0.12 7 0.11" />
+      </geometry>
+    </collision>
+    <visual name="tie2_4.27">
+      <origin xyz="6.05 0 4.27" rpy="0 0 0" />
+      <geometry>
+        <box size="0.12 7 0.11" />
+      </geometry>
+      <material name="tie2_4.27_paint">
+        <color rgba="0.12 0.53 0.58 1" />
+      </material>
+    </visual>
+    <collision name="tie2_4.27">
+      <origin xyz="6.05 0 4.27" rpy="0 0 0" />
+      <geometry>
+        <box size="0.12 7 0.11" />
+      </geometry>
+    </collision>
+    <visual name="tie2_4.98">
+      <origin xyz="6.05 0 4.98" rpy="0 0 0" />
+      <geometry>
+        <box size="0.12 7 0.11" />
+      </geometry>
+      <material name="tie2_4.98_paint">
+        <color rgba="0.12 0.53 0.58 1" />
+      </material>
+    </visual>
+    <collision name="tie2_4.98">
+      <origin xyz="6.05 0 4.98" rpy="0 0 0" />
+      <geometry>
+        <box size="0.12 7 0.11" />
+      </geometry>
+    </collision>
+    <visual name="roof-1">
+      <origin xyz="2.2 -1.92 5.46" rpy="0.14 0 0" />
+      <geometry>
+        <box size="8.42 3.9 .095" />
+      </geometry>
+      <material name="roof-1_paint">
+        <color rgba="0.28 0.36 0.39 1" />
+      </material>
+    </visual>
+    <collision name="roof-1">
+      <origin xyz="2.2 -1.92 5.46" rpy="0.14 0 0" />
+      <geometry>
+        <box size="8.42 3.9 .095" />
+      </geometry>
+    </collision>
+    <visual name="purlin-1_0">
+      <origin xyz="2.2 -0.26 5.59334" rpy="0 0 0" />
+      <geometry>
+        <box size="8.34 0.078 0.1" />
+      </geometry>
+      <material name="purlin-1_0_paint">
+        <color rgba="0.64 0.68 0.68 1" />
+      </material>
+    </visual>
+    <collision name="purlin-1_0">
+      <origin xyz="2.2 -0.26 5.59334" rpy="0 0 0" />
+      <geometry>
+        <box size="8.34 0.078 0.1" />
+      </geometry>
+    </collision>
+    <visual name="purlin-1_1">
+      <origin xyz="2.2 -0.79 5.51861" rpy="0 0 0" />
+      <geometry>
+        <box size="8.34 0.078 0.1" />
+      </geometry>
+      <material name="purlin-1_1_paint">
+        <color rgba="0.64 0.68 0.68 1" />
+      </material>
+    </visual>
+    <collision name="purlin-1_1">
+      <origin xyz="2.2 -0.79 5.51861" rpy="0 0 0" />
+      <geometry>
+        <box size="8.34 0.078 0.1" />
+      </geometry>
+    </collision>
+    <visual name="purlin-1_2">
+      <origin xyz="2.2 -1.32 5.44388" rpy="0 0 0" />
+      <geometry>
+        <box size="8.34 0.078 0.1" />
+      </geometry>
+      <material name="purlin-1_2_paint">
+        <color rgba="0.64 0.68 0.68 1" />
+      </material>
+    </visual>
+    <collision name="purlin-1_2">
+      <origin xyz="2.2 -1.32 5.44388" rpy="0 0 0" />
+      <geometry>
+        <box size="8.34 0.078 0.1" />
+      </geometry>
+    </collision>
+    <visual name="purlin-1_3">
+      <origin xyz="2.2 -1.85 5.36915" rpy="0 0 0" />
+      <geometry>
+        <box size="8.34 0.078 0.1" />
+      </geometry>
+      <material name="purlin-1_3_paint">
+        <color rgba="0.64 0.68 0.68 1" />
+      </material>
+    </visual>
+    <collision name="purlin-1_3">
+      <origin xyz="2.2 -1.85 5.36915" rpy="0 0 0" />
+      <geometry>
+        <box size="8.34 0.078 0.1" />
+      </geometry>
+    </collision>
+    <visual name="purlin-1_4">
+      <origin xyz="2.2 -2.38 5.29442" rpy="0 0 0" />
+      <geometry>
+        <box size="8.34 0.078 0.1" />
+      </geometry>
+      <material name="purlin-1_4_paint">
+        <color rgba="0.64 0.68 0.68 1" />
+      </material>
+    </visual>
+    <collision name="purlin-1_4">
+      <origin xyz="2.2 -2.38 5.29442" rpy="0 0 0" />
+      <geometry>
+        <box size="8.34 0.078 0.1" />
+      </geometry>
+    </collision>
+    <visual name="purlin-1_5">
+      <origin xyz="2.2 -2.91 5.21969" rpy="0 0 0" />
+      <geometry>
+        <box size="8.34 0.078 0.1" />
+      </geometry>
+      <material name="purlin-1_5_paint">
+        <color rgba="0.64 0.68 0.68 1" />
+      </material>
+    </visual>
+    <collision name="purlin-1_5">
+      <origin xyz="2.2 -2.91 5.21969" rpy="0 0 0" />
+      <geometry>
+        <box size="8.34 0.078 0.1" />
+      </geometry>
+    </collision>
+    <visual name="purlin-1_6">
+      <origin xyz="2.2 -3.44 5.14496" rpy="0 0 0" />
+      <geometry>
+        <box size="8.34 0.078 0.1" />
+      </geometry>
+      <material name="purlin-1_6_paint">
+        <color rgba="0.64 0.68 0.68 1" />
+      </material>
+    </visual>
+    <collision name="purlin-1_6">
+      <origin xyz="2.2 -3.44 5.14496" rpy="0 0 0" />
+      <geometry>
+        <box size="8.34 0.078 0.1" />
+      </geometry>
+    </collision>
+    <visual name="service-1_0">
+      <origin xyz="2.2 -3.37 3.13" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.079" length="7.94" />
+      </geometry>
+      <material name="service-1_0_paint">
+        <color rgba="0.14 0.35 0.25 1" />
+      </material>
+    </visual>
+    <collision name="service-1_0">
+      <origin xyz="2.2 -3.37 3.13" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.079" length="7.94" />
+      </geometry>
+    </collision>
+    <visual name="service-1_1">
+      <origin xyz="2.2 -3.37 3.36" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.079" length="7.94" />
+      </geometry>
+      <material name="service-1_1_paint">
+        <color rgba="0.64 0.68 0.68 1" />
+      </material>
+    </visual>
+    <collision name="service-1_1">
+      <origin xyz="2.2 -3.37 3.36" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.079" length="7.94" />
+      </geometry>
+    </collision>
+    <visual name="service-1_2">
+      <origin xyz="2.2 -3.37 3.59" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.079" length="7.94" />
+      </geometry>
+      <material name="service-1_2_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="service-1_2">
+      <origin xyz="2.2 -3.37 3.59" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.079" length="7.94" />
+      </geometry>
+    </collision>
+    <visual name="roof1">
+      <origin xyz="2.2 1.92 5.46" rpy="-0.14 0 0" />
+      <geometry>
+        <box size="8.42 3.9 .095" />
+      </geometry>
+      <material name="roof1_paint">
+        <color rgba="0.28 0.36 0.39 1" />
+      </material>
+    </visual>
+    <collision name="roof1">
+      <origin xyz="2.2 1.92 5.46" rpy="-0.14 0 0" />
+      <geometry>
+        <box size="8.42 3.9 .095" />
+      </geometry>
+    </collision>
+    <visual name="purlin1_0">
+      <origin xyz="2.2 0.26 5.59334" rpy="0 0 0" />
+      <geometry>
+        <box size="8.34 0.078 0.1" />
+      </geometry>
+      <material name="purlin1_0_paint">
+        <color rgba="0.64 0.68 0.68 1" />
+      </material>
+    </visual>
+    <collision name="purlin1_0">
+      <origin xyz="2.2 0.26 5.59334" rpy="0 0 0" />
+      <geometry>
+        <box size="8.34 0.078 0.1" />
+      </geometry>
+    </collision>
+    <visual name="purlin1_1">
+      <origin xyz="2.2 0.79 5.51861" rpy="0 0 0" />
+      <geometry>
+        <box size="8.34 0.078 0.1" />
+      </geometry>
+      <material name="purlin1_1_paint">
+        <color rgba="0.64 0.68 0.68 1" />
+      </material>
+    </visual>
+    <collision name="purlin1_1">
+      <origin xyz="2.2 0.79 5.51861" rpy="0 0 0" />
+      <geometry>
+        <box size="8.34 0.078 0.1" />
+      </geometry>
+    </collision>
+    <visual name="purlin1_2">
+      <origin xyz="2.2 1.32 5.44388" rpy="0 0 0" />
+      <geometry>
+        <box size="8.34 0.078 0.1" />
+      </geometry>
+      <material name="purlin1_2_paint">
+        <color rgba="0.64 0.68 0.68 1" />
+      </material>
+    </visual>
+    <collision name="purlin1_2">
+      <origin xyz="2.2 1.32 5.44388" rpy="0 0 0" />
+      <geometry>
+        <box size="8.34 0.078 0.1" />
+      </geometry>
+    </collision>
+    <visual name="purlin1_3">
+      <origin xyz="2.2 1.85 5.36915" rpy="0 0 0" />
+      <geometry>
+        <box size="8.34 0.078 0.1" />
+      </geometry>
+      <material name="purlin1_3_paint">
+        <color rgba="0.64 0.68 0.68 1" />
+      </material>
+    </visual>
+    <collision name="purlin1_3">
+      <origin xyz="2.2 1.85 5.36915" rpy="0 0 0" />
+      <geometry>
+        <box size="8.34 0.078 0.1" />
+      </geometry>
+    </collision>
+    <visual name="purlin1_4">
+      <origin xyz="2.2 2.38 5.29442" rpy="0 0 0" />
+      <geometry>
+        <box size="8.34 0.078 0.1" />
+      </geometry>
+      <material name="purlin1_4_paint">
+        <color rgba="0.64 0.68 0.68 1" />
+      </material>
+    </visual>
+    <collision name="purlin1_4">
+      <origin xyz="2.2 2.38 5.29442" rpy="0 0 0" />
+      <geometry>
+        <box size="8.34 0.078 0.1" />
+      </geometry>
+    </collision>
+    <visual name="purlin1_5">
+      <origin xyz="2.2 2.91 5.21969" rpy="0 0 0" />
+      <geometry>
+        <box size="8.34 0.078 0.1" />
+      </geometry>
+      <material name="purlin1_5_paint">
+        <color rgba="0.64 0.68 0.68 1" />
+      </material>
+    </visual>
+    <collision name="purlin1_5">
+      <origin xyz="2.2 2.91 5.21969" rpy="0 0 0" />
+      <geometry>
+        <box size="8.34 0.078 0.1" />
+      </geometry>
+    </collision>
+    <visual name="purlin1_6">
+      <origin xyz="2.2 3.44 5.14496" rpy="0 0 0" />
+      <geometry>
+        <box size="8.34 0.078 0.1" />
+      </geometry>
+      <material name="purlin1_6_paint">
+        <color rgba="0.64 0.68 0.68 1" />
+      </material>
+    </visual>
+    <collision name="purlin1_6">
+      <origin xyz="2.2 3.44 5.14496" rpy="0 0 0" />
+      <geometry>
+        <box size="8.34 0.078 0.1" />
+      </geometry>
+    </collision>
+    <visual name="service1_0">
+      <origin xyz="2.2 3.37 3.13" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.079" length="7.94" />
+      </geometry>
+      <material name="service1_0_paint">
+        <color rgba="0.14 0.35 0.25 1" />
+      </material>
+    </visual>
+    <collision name="service1_0">
+      <origin xyz="2.2 3.37 3.13" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.079" length="7.94" />
+      </geometry>
+    </collision>
+    <visual name="service1_1">
+      <origin xyz="2.2 3.37 3.36" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.079" length="7.94" />
+      </geometry>
+      <material name="service1_1_paint">
+        <color rgba="0.64 0.68 0.68 1" />
+      </material>
+    </visual>
+    <collision name="service1_1">
+      <origin xyz="2.2 3.37 3.36" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.079" length="7.94" />
+      </geometry>
+    </collision>
+    <visual name="service1_2">
+      <origin xyz="2.2 3.37 3.59" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.079" length="7.94" />
+      </geometry>
+      <material name="service1_2_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="service1_2">
+      <origin xyz="2.2 3.37 3.59" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.079" length="7.94" />
+      </geometry>
+    </collision>
+    <visual name="back0">
+      <origin xyz="5.87 0 1.45" rpy="-1.5707963 0 0" />
+      <geometry>
+        <cylinder radius="0.14" length="7.06" />
+      </geometry>
+      <material name="back0_paint">
+        <color rgba="0.64 0.68 0.68 1" />
+      </material>
+    </visual>
+    <collision name="back0">
+      <origin xyz="5.87 0 1.45" rpy="-1.5707963 0 0" />
+      <geometry>
+        <cylinder radius="0.14" length="7.06" />
+      </geometry>
+    </collision>
+    <visual name="back1">
+      <origin xyz="5.87 0 1.88" rpy="-1.5707963 0 0" />
+      <geometry>
+        <cylinder radius="0.14" length="7.06" />
+      </geometry>
+      <material name="back1_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="back1">
+      <origin xyz="5.87 0 1.88" rpy="-1.5707963 0 0" />
+      <geometry>
+        <cylinder radius="0.14" length="7.06" />
+      </geometry>
+    </collision>
+    <visual name="back2">
+      <origin xyz="5.87 0 2.31" rpy="-1.5707963 0 0" />
+      <geometry>
+        <cylinder radius="0.14" length="7.06" />
+      </geometry>
+      <material name="back2_paint">
+        <color rgba="0.14 0.35 0.25 1" />
+      </material>
+    </visual>
+    <collision name="back2">
+      <origin xyz="5.87 0 2.31" rpy="-1.5707963 0 0" />
+      <geometry>
+        <cylinder radius="0.14" length="7.06" />
+      </geometry>
+    </collision>
+    <visual name="rear-1">
+      <origin xyz="5.87 -2.5 1.6" rpy="0 0 0" />
+      <geometry>
+        <box size="0.12 0.14 3.2" />
+      </geometry>
+      <material name="rear-1_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="rear-1">
+      <origin xyz="5.87 -2.5 1.6" rpy="0 0 0" />
+      <geometry>
+        <box size="0.12 0.14 3.2" />
+      </geometry>
+    </collision>
+    <visual name="rear1">
+      <origin xyz="5.87 2.5 1.6" rpy="0 0 0" />
+      <geometry>
+        <box size="0.12 0.14 3.2" />
+      </geometry>
+      <material name="rear1_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="rear1">
+      <origin xyz="5.87 2.5 1.6" rpy="0 0 0" />
+      <geometry>
+        <box size="0.12 0.14 3.2" />
+      </geometry>
+    </collision>
+  </link>
+</robot>

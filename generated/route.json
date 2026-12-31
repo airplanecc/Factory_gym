@@ -1,0 +1,358 @@
+{
+  "radius_m": 0.741434197881476,
+  "length_m": 145.526,
+  "segments": [
+    {
+      "start": 2,
+      "end": 3,
+      "straight_conflicts": [],
+      "waypoints": [
+        [
+          -21.12,
+          16.27
+        ],
+        [
+          -28.55,
+          17.85
+        ]
+      ],
+      "clearance_m": 0.8187,
+      "length_m": 7.596
+    },
+    {
+      "start": 3,
+      "end": 4,
+      "straight_conflicts": [],
+      "waypoints": [
+        [
+          -28.55,
+          17.85
+        ],
+        [
+          -39.07,
+          7.8
+        ]
+      ],
+      "clearance_m": 0.9187,
+      "length_m": 14.549
+    },
+    {
+      "start": 4,
+      "end": 5,
+      "straight_conflicts": [
+        "device_10"
+      ],
+      "waypoints": [
+        [
+          -39.07,
+          7.8
+        ],
+        [
+          -38.51,
+          10.85
+        ],
+        [
+          -39.96,
+          12.25
+        ]
+      ],
+      "clearance_m": 0.8571,
+      "length_m": 5.117
+    },
+    {
+      "start": 5,
+      "end": 6,
+      "straight_conflicts": [],
+      "waypoints": [
+        [
+          -39.96,
+          12.25
+        ],
+        [
+          -42.8,
+          9.36
+        ]
+      ],
+      "clearance_m": 0.9115,
+      "length_m": 4.052
+    },
+    {
+      "start": 6,
+      "end": 8,
+      "straight_conflicts": [
+        "device_11"
+      ],
+      "waypoints": [
+        [
+          -42.8,
+          9.36
+        ],
+        [
+          -46.6,
+          9.61
+        ],
+        [
+          -48.12,
+          8.02
+        ]
+      ],
+      "clearance_m": 1.1162,
+      "length_m": 6.008
+    },
+    {
+      "start": 8,
+      "end": 10,
+      "straight_conflicts": [
+        "instrument_room",
+        "device_15"
+      ],
+      "waypoints": [
+        [
+          -48.12,
+          8.02
+        ],
+        [
+          -49.59,
+          7.5
+        ],
+        [
+          -50,
+          5.1
+        ],
+        [
+          -59.68,
+          4.96
+        ],
+        [
+          -59.68,
+          9.95
+        ],
+        [
+          -59.68,
+          12.34
+        ]
+      ],
+      "clearance_m": 1.08,
+      "length_m": 21.055
+    },
+    {
+      "start": 10,
+      "end": 11,
+      "straight_conflicts": [
+        "instrument_room",
+        "device_16"
+      ],
+      "waypoints": [
+        [
+          -59.68,
+          12.34
+        ],
+        [
+          -59.68,
+          4.96
+        ],
+        [
+          -64.2,
+          6.1
+        ],
+        [
+          -63.83,
+          11.94
+        ]
+      ],
+      "clearance_m": 0.75,
+      "length_m": 17.893
+    },
+    {
+      "start": 11,
+      "end": 12,
+      "straight_conflicts": [
+        "device_23"
+      ],
+      "waypoints": [
+        [
+          -63.83,
+          11.94
+        ],
+        [
+          -66.4,
+          4.25
+        ],
+        [
+          -72.2,
+          2.2
+        ]
+      ],
+      "clearance_m": 0.75,
+      "length_m": 14.26
+    },
+    {
+      "start": 12,
+      "end": 13,
+      "straight_conflicts": [],
+      "waypoints": [
+        [
+          -72.2,
+          2.2
+        ],
+        [
+          -77.3,
+          1.6
+        ]
+      ],
+      "clearance_m": 1.5302,
+      "length_m": 5.135
+    },
+    {
+      "start": 13,
+      "end": 14,
+      "straight_conflicts": [],
+      "waypoints": [
+        [
+          -77.3,
+          1.6
+        ],
+        [
+          -73.77,
+          2.2
+        ]
+      ],
+      "clearance_m": 1.407,
+      "length_m": 3.581
+    },
+    {
+      "start": 14,
+      "end": 15,
+      "straight_conflicts": [],
+      "waypoints": [
+        [
+          -73.77,
+          2.2
+        ],
+        [
+          -70.0,
+          2.57
+        ]
+      ],
+      "clearance_m": 1.811,
+      "length_m": 3.788
+    },
+    {
+      "start": 15,
+      "end": 16,
+      "straight_conflicts": [],
+      "waypoints": [
+        [
+          -70.0,
+          2.57
+        ],
+        [
+          -64.87,
+          3.25
+        ]
+      ],
+      "clearance_m": 2.1576,
+      "length_m": 5.175
+    },
+    {
+      "start": 16,
+      "end": 17,
+      "straight_conflicts": [],
+      "waypoints": [
+        [
+          -64.87,
+          3.25
+        ],
+        [
+          -58.4,
+          4.72
+        ]
+      ],
+      "clearance_m": 1.434,
+      "length_m": 6.635
+    },
+    {
+      "start": 17,
+      "end": 18,
+      "straight_conflicts": [
+        "pipe_south_run",
+        "device_12"
+      ],
+      "waypoints": [
+        [
+          -58.4,
+          4.72
+        ],
+        [
+          -49.35,
+          4.28
+        ],
+        [
+          -48.85,
+          5.49
+        ]
+      ],
+      "clearance_m": 0.7528,
+      "length_m": 10.37
+    },
+    {
+      "start": 18,
+      "end": 19,
+      "straight_conflicts": [
+        "pipe_south_run",
+        "device_12"
+      ],
+      "waypoints": [
+        [
+          -48.85,
+          5.49
+        ],
+        [
+          -49.51,
+          6.3
+        ],
+        [
+          -50.16,
+          7.96
+        ]
+      ],
+      "clearance_m": 0.7528,
+      "length_m": 2.828
+    },
+    {
+      "start": 19,
+      "end": 20,
+      "straight_conflicts": [
+        "device_11"
+      ],
+      "waypoints": [
+        [
+          -50.16,
+          7.96
+        ],
+        [
+          -47.4,
+          9.55
+        ],
+        [
+          -45.1,
+          9.55
+        ],
+        [
+          -42.1,
+          7.25
+        ],
+        [
+          -38,
+          5.78
+        ],
+        [
+          -34.42,
+          4.33
+        ]
+      ],
+      "clearance_m": 0.9595,
+      "length_m": 17.484
+    }
+  ]
+}

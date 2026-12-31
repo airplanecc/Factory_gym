@@ -1,0 +1,1550 @@
+{
+  "xy_transform": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "map_alignment": "identity XY by user instruction",
+  "ground_band_z_m": [
+    -1.0,
+    -0.35
+  ],
+  "tanks": [
+    {
+      "seed_xyzr": [
+        -14.29,
+        70.33,
+        6.9,
+        6.86
+      ],
+      "fit_xyzr": [
+        -14.5607,
+        70.2136,
+        7.8967,
+        6.9717
+      ],
+      "candidate_points": 8501,
+      "seed_inliers_025m": 2167,
+      "seed_median_abs_residual_m": 0.5552,
+      "fit_inliers_025m": 3188,
+      "fit_median_abs_residual_m": 0.4633
+    },
+    {
+      "seed_xyzr": [
+        -12.38,
+        47.85,
+        5.1,
+        6.56
+      ],
+      "fit_xyzr": [
+        -11.9791,
+        47.8345,
+        7.5785,
+        6.3967
+      ],
+      "candidate_points": 14348,
+      "seed_inliers_025m": 2640,
+      "seed_median_abs_residual_m": 0.6275,
+      "fit_inliers_025m": 8323,
+      "fit_median_abs_residual_m": 0.1454
+    },
+    {
+      "seed_xyzr": [
+        -43.86,
+        44.58,
+        7.0,
+        6.38
+      ],
+      "fit_xyzr": [
+        -43.7972,
+        44.6246,
+        7.2779,
+        6.438
+      ],
+      "candidate_points": 12519,
+      "seed_inliers_025m": 8348,
+      "seed_median_abs_residual_m": 0.1524,
+      "fit_inliers_025m": 9219,
+      "fit_median_abs_residual_m": 0.0719
+    }
+  ],
+  "background": [
+    {
+      "asset": "wall_northwest",
+      "start_xy": [
+        -86.0,
+        91.1
+      ],
+      "end_xy": [
+        -66.0,
+        87.6
+      ],
+      "top_z": 2.75,
+      "candidate_points_by_bay": [
+        12,
+        22,
+        8,
+        30,
+        36,
+        48
+      ],
+      "source": "scan_guided_approximation"
+    },
+    {
+      "asset": "wall_north_west",
+      "start_xy": [
+        -65.0,
+        88.1
+      ],
+      "end_xy": [
+        -42.0,
+        94.6
+      ],
+      "top_z": 3.45,
+      "candidate_points_by_bay": [
+        218,
+        185,
+        190,
+        256,
+        222,
+        203
+      ],
+      "source": "scan_guided_approximation"
+    },
+    {
+      "asset": "wall_north_east",
+      "start_xy": [
+        -39.0,
+        94.1
+      ],
+      "end_xy": [
+        -7.0,
+        101.8
+      ],
+      "top_z": 3.45,
+      "candidate_points_by_bay": [
+        322,
+        357,
+        536,
+        607,
+        690,
+        836,
+        1204,
+        1135,
+        1137
+      ],
+      "source": "scan_guided_approximation"
+    },
+    {
+      "asset": "wall_northeast",
+      "start_xy": [
+        -6.5,
+        101.4
+      ],
+      "end_xy": [
+        9.5,
+        83.1
+      ],
+      "top_z": 4.35,
+      "candidate_points_by_bay": [
+        690,
+        1623,
+        1893,
+        2206,
+        1823,
+        2160,
+        691
+      ],
+      "source": "scan_guided_approximation"
+    },
+    {
+      "asset": "wall_east_south",
+      "start_xy": [
+        21.8,
+        39.5
+      ],
+      "end_xy": [
+        24.1,
+        23.3
+      ],
+      "top_z": 3.0,
+      "candidate_points_by_bay": [
+        2079,
+        2236,
+        2499,
+        2303,
+        1877
+      ],
+      "source": "scan_guided_approximation"
+    },
+    {
+      "asset": "rack_east_inner",
+      "start_xy": [
+        11.2,
+        40.0
+      ],
+      "end_xy": [
+        6.55,
+        74.5
+      ],
+      "top_z": 3.55,
+      "candidate_points_by_bay": [
+        2968,
+        2459,
+        2823,
+        3542,
+        5272,
+        3377,
+        3433,
+        5168,
+        4774
+      ],
+      "source": "scan_guided_approximation"
+    },
+    {
+      "asset": "rack_east_inner_extension",
+      "start_xy": [
+        6.55,
+        74.5
+      ],
+      "end_xy": [
+        5.56,
+        84.0
+      ],
+      "top_z": 3.55,
+      "candidate_points_by_bay": [
+        1986,
+        1726,
+        1266
+      ],
+      "source": "scan_guided_approximation"
+    },
+    {
+      "asset": "rack_east_outer",
+      "start_xy": [
+        22.5,
+        25.0
+      ],
+      "end_xy": [
+        20.8,
+        48.5
+      ],
+      "top_z": 5.2,
+      "candidate_points_by_bay": [
+        4948,
+        4885,
+        3751,
+        3757,
+        1384,
+        1041
+      ],
+      "source": "scan_guided_approximation"
+    },
+    {
+      "asset": "tank_enclosure_1",
+      "start_xy": [
+        -7.351522176030036,
+        75.26152065663804
+      ],
+      "end_xy": [
+        -21.769877823969964,
+        65.16567934336196
+      ],
+      "top_z": 7.67,
+      "tank": 1,
+      "faces": [
+        {
+          "face": 0,
+          "observed_points_by_beam": [
+            208,
+            650,
+            22,
+            25
+          ],
+          "inferred": false
+        },
+        {
+          "face": 1,
+          "observed_points_by_beam": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "inferred": true
+        },
+        {
+          "face": 2,
+          "observed_points_by_beam": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "inferred": true
+        },
+        {
+          "face": 3,
+          "observed_points_by_beam": [
+            12,
+            339,
+            154,
+            104
+          ],
+          "inferred": false
+        },
+        {
+          "face": 4,
+          "observed_points_by_beam": [
+            314,
+            1114,
+            389,
+            201
+          ],
+          "inferred": false
+        },
+        {
+          "face": 5,
+          "observed_points_by_beam": [
+            1360,
+            1265,
+            156,
+            145
+          ],
+          "inferred": false
+        }
+      ],
+      "envelope_apothem_m": 7.621700000000001,
+      "suppressed_scan_points": 3890,
+      "candidate_envelope_points": 17777,
+      "unresolved_geometry": "Unmatched scan returns retained subject to sphere filtering",
+      "source": "scan_guided_approximation"
+    },
+    {
+      "asset": "tank_enclosure_2",
+      "start_xy": [
+        -5.31380047729914,
+        52.50159297022072
+      ],
+      "end_xy": [
+        -18.644399522700862,
+        43.16740702977928
+      ],
+      "top_z": 9.58,
+      "tank": 2,
+      "faces": [
+        {
+          "face": 0,
+          "observed_points_by_beam": [
+            206,
+            1040,
+            476,
+            219,
+            23
+          ],
+          "inferred": false
+        },
+        {
+          "face": 1,
+          "observed_points_by_beam": [
+            19,
+            428,
+            186,
+            87,
+            16
+          ],
+          "inferred": false
+        },
+        {
+          "face": 2,
+          "observed_points_by_beam": [
+            212,
+            275,
+            177,
+            183,
+            99
+          ],
+          "inferred": false
+        },
+        {
+          "face": 3,
+          "observed_points_by_beam": [
+            281,
+            886,
+            665,
+            449,
+            174
+          ],
+          "inferred": false
+        },
+        {
+          "face": 4,
+          "observed_points_by_beam": [
+            372,
+            1549,
+            627,
+            339,
+            132
+          ],
+          "inferred": false
+        },
+        {
+          "face": 5,
+          "observed_points_by_beam": [
+            1198,
+            1780,
+            564,
+            296,
+            114
+          ],
+          "inferred": false
+        }
+      ],
+      "envelope_apothem_m": 7.0467,
+      "suppressed_scan_points": 9986,
+      "candidate_envelope_points": 24543,
+      "unresolved_geometry": "Unmatched scan returns retained subject to sphere filtering",
+      "source": "scan_guided_approximation"
+    },
+    {
+      "asset": "tank_enclosure_3",
+      "start_xy": [
+        -37.092835827138416,
+        49.31904633274078
+      ],
+      "end_xy": [
+        -50.50156417286158,
+        39.93015366725922
+      ],
+      "top_z": 10.37,
+      "tank": 3,
+      "faces": [
+        {
+          "face": 0,
+          "observed_points_by_beam": [
+            35,
+            81,
+            83,
+            40
+          ],
+          "inferred": false
+        },
+        {
+          "face": 1,
+          "observed_points_by_beam": [
+            7,
+            27,
+            26,
+            14
+          ],
+          "inferred": false
+        },
+        {
+          "face": 2,
+          "observed_points_by_beam": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "inferred": true
+        },
+        {
+          "face": 3,
+          "observed_points_by_beam": [
+            15,
+            63,
+            91,
+            61
+          ],
+          "inferred": false
+        },
+        {
+          "face": 4,
+          "observed_points_by_beam": [
+            62,
+            241,
+            203,
+            159
+          ],
+          "inferred": false
+        },
+        {
+          "face": 5,
+          "observed_points_by_beam": [
+            97,
+            245,
+            215,
+            139
+          ],
+          "inferred": false
+        }
+      ],
+      "envelope_apothem_m": 7.088,
+      "suppressed_scan_points": 651,
+      "candidate_envelope_points": 6070,
+      "unresolved_geometry": "Unmatched scan returns retained subject to sphere filtering",
+      "source": "scan_guided_approximation"
+    },
+    {
+      "asset": "pipe_south_run",
+      "start_xy": [
+        -52.0,
+        7.15
+      ],
+      "end_xy": [
+        -37.0,
+        3.35
+      ],
+      "top_z": 1.7999999999999998,
+      "candidate_points_by_bay": [
+        51,
+        53,
+        50,
+        58,
+        42,
+        34,
+        39,
+        37,
+        12
+      ],
+      "replaced_points": 376,
+      "source": "scan_guided_approximation"
+    },
+    {
+      "asset": "pipe_tank_east_approach",
+      "start_xy": [
+        8.95,
+        46.75
+      ],
+      "end_xy": [
+        11.6,
+        46.75
+      ],
+      "top_z": 3.06,
+      "candidate_points_by_bay": [
+        76,
+        103
+      ],
+      "replaced_points": 179,
+      "source": "scan_guided_approximation"
+    },
+    {
+      "asset": "tank_pipe_network",
+      "start_xy": [
+        -3.2,
+        73.0
+      ],
+      "end_xy": [
+        -0.2,
+        41.0
+      ],
+      "top_z": 1.94,
+      "candidate_points_by_bay": [
+        138,
+        42,
+        8,
+        3,
+        6,
+        0,
+        0,
+        1,
+        37,
+        0,
+        35,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "inferred_length_m": 20.8,
+      "replaced_points": 270,
+      "source": "scan_guided_approximation"
+    },
+    {
+      "asset": "tank_pipe_network",
+      "start_xy": [
+        -11.215467272669956,
+        70.2136
+      ],
+      "end_xy": [
+        -2.938775,
+        70.2136
+      ],
+      "top_z": 1.94,
+      "candidate_points_by_bay": [
+        16,
+        9,
+        237,
+        23,
+        16
+      ],
+      "inferred_length_m": 0.0,
+      "replaced_points": 301,
+      "source": "scan_guided_approximation"
+    },
+    {
+      "asset": "tank_pipe_network",
+      "start_xy": [
+        -9.278143014041135,
+        47.8345
+      ],
+      "end_xy": [
+        -0.8407343750000003,
+        47.8345
+      ],
+      "top_z": 1.94,
+      "candidate_points_by_bay": [
+        52,
+        15,
+        109,
+        0,
+        0
+      ],
+      "inferred_length_m": 3.37,
+      "replaced_points": 176,
+      "source": "scan_guided_approximation"
+    }
+  ],
+  "stations": [
+    {
+      "id": 2,
+      "source_xy": [
+        -21.12,
+        16.27
+      ],
+      "stop_xyz": [
+        -21.12,
+        16.27,
+        -0.62
+      ],
+      "source_low_scan_clearance_m": 4.166,
+      "stop_low_scan_clearance_m": 4.166,
+      "ground_band_points_1m": 13,
+      "ground_band_points_3m": 147,
+      "median_ground_band_z_m": -0.601,
+      "xy_status": "identity_xy_by_user",
+      "nearest_source_scan_xyz": [
+        -21.112043380737305,
+        16.03374481201172,
+        -0.5781674981117249
+      ],
+      "nearest_source_scan_xy_m": 0.236,
+      "nearest_stop_scan_xyz": [
+        -21.112043380737305,
+        16.03374481201172,
+        -0.5781674981117249
+      ],
+      "nearest_stop_scan_xy_m": 0.236,
+      "ground_z_world_m": -0.62
+    },
+    {
+      "id": 3,
+      "source_xy": [
+        -28.55,
+        17.85
+      ],
+      "stop_xyz": [
+        -28.55,
+        17.85,
+        -0.62
+      ],
+      "source_low_scan_clearance_m": 4.474,
+      "stop_low_scan_clearance_m": 4.474,
+      "ground_band_points_1m": 3,
+      "ground_band_points_3m": 118,
+      "median_ground_band_z_m": -0.638,
+      "xy_status": "identity_xy_by_user",
+      "nearest_source_scan_xyz": [
+        -27.907485961914062,
+        17.929611206054688,
+        -0.6156241297721863
+      ],
+      "nearest_source_scan_xy_m": 0.647,
+      "nearest_stop_scan_xyz": [
+        -27.907485961914062,
+        17.929611206054688,
+        -0.6156241297721863
+      ],
+      "nearest_stop_scan_xy_m": 0.647,
+      "ground_z_world_m": -0.62
+    },
+    {
+      "id": 4,
+      "source_xy": [
+        -39.07,
+        7.8
+      ],
+      "stop_xyz": [
+        -39.07,
+        7.8,
+        -0.62
+      ],
+      "source_low_scan_clearance_m": 2.089,
+      "stop_low_scan_clearance_m": 2.089,
+      "ground_band_points_1m": 0,
+      "ground_band_points_3m": 13,
+      "median_ground_band_z_m": -0.565,
+      "xy_status": "identity_xy_by_user",
+      "nearest_source_scan_xyz": [
+        -39.53228759765625,
+        6.515254974365234,
+        0.5527487993240356
+      ],
+      "nearest_source_scan_xy_m": 1.365,
+      "nearest_stop_scan_xyz": [
+        -39.53228759765625,
+        6.515254974365234,
+        0.5527487993240356
+      ],
+      "nearest_stop_scan_xy_m": 1.365,
+      "ground_z_world_m": -0.62
+    },
+    {
+      "id": 5,
+      "source_xy": [
+        -39.96,
+        12.25
+      ],
+      "stop_xyz": [
+        -39.96,
+        12.25,
+        -0.62
+      ],
+      "source_low_scan_clearance_m": 4.902,
+      "stop_low_scan_clearance_m": 4.902,
+      "ground_band_points_1m": 0,
+      "ground_band_points_3m": 0,
+      "median_ground_band_z_m": null,
+      "xy_status": "identity_xy_by_user",
+      "nearest_source_scan_xyz": [
+        -39.187652587890625,
+        16.982925415039062,
+        2.1504111289978027
+      ],
+      "nearest_source_scan_xy_m": 4.796,
+      "nearest_stop_scan_xyz": [
+        -39.187652587890625,
+        16.982925415039062,
+        2.1504111289978027
+      ],
+      "nearest_stop_scan_xy_m": 4.796,
+      "ground_z_world_m": -0.62
+    },
+    {
+      "id": 6,
+      "source_xy": [
+        -42.8,
+        9.36
+      ],
+      "stop_xyz": [
+        -42.8,
+        9.36,
+        -0.62
+      ],
+      "source_low_scan_clearance_m": 1.86,
+      "stop_low_scan_clearance_m": 1.86,
+      "ground_band_points_1m": 0,
+      "ground_band_points_3m": 21,
+      "median_ground_band_z_m": -0.596,
+      "xy_status": "identity_xy_by_user",
+      "nearest_source_scan_xyz": [
+        -42.81772994995117,
+        7.443655014038086,
+        -0.5959361791610718
+      ],
+      "nearest_source_scan_xy_m": 1.916,
+      "nearest_stop_scan_xyz": [
+        -42.81772994995117,
+        7.443655014038086,
+        -0.5959361791610718
+      ],
+      "nearest_stop_scan_xy_m": 1.916,
+      "ground_z_world_m": -0.62
+    },
+    {
+      "id": 8,
+      "source_xy": [
+        -48.12,
+        8.77
+      ],
+      "stop_xyz": [
+        -48.12,
+        8.02,
+        -0.62
+      ],
+      "source_low_scan_clearance_m": 0.02,
+      "stop_low_scan_clearance_m": 0.48,
+      "ground_band_points_1m": 9,
+      "ground_band_points_3m": 43,
+      "median_ground_band_z_m": -0.614,
+      "xy_status": "identity_xy_by_user",
+      "nearest_source_scan_xyz": [
+        -48.17454147338867,
+        8.727081298828125,
+        0.5241020917892456
+      ],
+      "nearest_source_scan_xy_m": 0.069,
+      "nearest_stop_scan_xyz": [
+        -48.29741287231445,
+        8.557769775390625,
+        1.6524556875228882
+      ],
+      "nearest_stop_scan_xy_m": 0.566,
+      "ground_z_world_m": -0.62
+    },
+    {
+      "id": 10,
+      "source_xy": [
+        -59.68,
+        12.34
+      ],
+      "stop_xyz": [
+        -59.68,
+        12.34,
+        -0.33999999999999997
+      ],
+      "source_low_scan_clearance_m": 4.93,
+      "stop_low_scan_clearance_m": 4.93,
+      "ground_band_points_1m": 0,
+      "ground_band_points_3m": 1,
+      "median_ground_band_z_m": -0.663,
+      "xy_status": "identity_xy_by_user",
+      "nearest_source_scan_xyz": [
+        -60.377498626708984,
+        9.462394714355469,
+        1.0343668460845947
+      ],
+      "nearest_source_scan_xy_m": 2.961,
+      "nearest_stop_scan_xyz": [
+        -60.377498626708984,
+        9.462394714355469,
+        1.0343668460845947
+      ],
+      "nearest_stop_scan_xy_m": 2.961,
+      "ground_z_world_m": -0.34
+    },
+    {
+      "id": 11,
+      "source_xy": [
+        -63.83,
+        11.94
+      ],
+      "stop_xyz": [
+        -63.83,
+        11.94,
+        -0.62
+      ],
+      "source_low_scan_clearance_m": 9.08,
+      "stop_low_scan_clearance_m": 9.08,
+      "ground_band_points_1m": 0,
+      "ground_band_points_3m": 18,
+      "median_ground_band_z_m": -0.695,
+      "xy_status": "identity_xy_by_user",
+      "nearest_source_scan_xyz": [
+        -64.05828857421875,
+        10.450138092041016,
+        -0.17094315588474274
+      ],
+      "nearest_source_scan_xy_m": 1.507,
+      "nearest_stop_scan_xyz": [
+        -64.05828857421875,
+        10.450138092041016,
+        -0.17094315588474274
+      ],
+      "nearest_stop_scan_xy_m": 1.507,
+      "ground_z_world_m": -0.62
+    },
+    {
+      "id": 12,
+      "source_xy": [
+        -72.2,
+        2.2
+      ],
+      "stop_xyz": [
+        -72.2,
+        2.2,
+        -0.62
+      ],
+      "source_low_scan_clearance_m": 19.892,
+      "stop_low_scan_clearance_m": 19.892,
+      "ground_band_points_1m": 0,
+      "ground_band_points_3m": 0,
+      "median_ground_band_z_m": null,
+      "xy_status": "identity_xy_by_user",
+      "nearest_source_scan_xyz": [
+        -68.6650390625,
+        -0.5354270935058594,
+        3.8757073879241943
+      ],
+      "nearest_source_scan_xy_m": 4.47,
+      "nearest_stop_scan_xyz": [
+        -68.6650390625,
+        -0.5354270935058594,
+        3.8757073879241943
+      ],
+      "nearest_stop_scan_xy_m": 4.47,
+      "ground_z_world_m": -0.62
+    },
+    {
+      "id": 13,
+      "source_xy": [
+        -77.3,
+        1.6
+      ],
+      "stop_xyz": [
+        -77.3,
+        1.6,
+        -0.62
+      ],
+      "source_low_scan_clearance_m": 24.729,
+      "stop_low_scan_clearance_m": 24.729,
+      "ground_band_points_1m": 0,
+      "ground_band_points_3m": 0,
+      "median_ground_band_z_m": null,
+      "xy_status": "identity_xy_by_user",
+      "nearest_source_scan_xyz": [
+        -77.33607482910156,
+        1.7350330352783203,
+        3.3422796726226807
+      ],
+      "nearest_source_scan_xy_m": 0.14,
+      "nearest_stop_scan_xyz": [
+        -77.33607482910156,
+        1.7350330352783203,
+        3.3422796726226807
+      ],
+      "nearest_stop_scan_xy_m": 0.14,
+      "ground_z_world_m": -0.62
+    },
+    {
+      "id": 14,
+      "source_xy": [
+        -73.77,
+        2.2
+      ],
+      "stop_xyz": [
+        -73.77,
+        2.2,
+        -0.62
+      ],
+      "source_low_scan_clearance_m": 21.283,
+      "stop_low_scan_clearance_m": 21.283,
+      "ground_band_points_1m": 0,
+      "ground_band_points_3m": 0,
+      "median_ground_band_z_m": null,
+      "xy_status": "identity_xy_by_user",
+      "nearest_source_scan_xyz": [
+        -76.69685363769531,
+        2.408794403076172,
+        2.6210129261016846
+      ],
+      "nearest_source_scan_xy_m": 2.934,
+      "nearest_stop_scan_xyz": [
+        -76.69685363769531,
+        2.408794403076172,
+        2.6210129261016846
+      ],
+      "nearest_stop_scan_xy_m": 2.934,
+      "ground_z_world_m": -0.62
+    },
+    {
+      "id": 15,
+      "source_xy": [
+        -70.0,
+        2.57
+      ],
+      "stop_xyz": [
+        -70.0,
+        2.57,
+        -0.62
+      ],
+      "source_low_scan_clearance_m": 17.8,
+      "stop_low_scan_clearance_m": 17.8,
+      "ground_band_points_1m": 0,
+      "ground_band_points_3m": 0,
+      "median_ground_band_z_m": null,
+      "xy_status": "identity_xy_by_user",
+      "nearest_source_scan_xyz": [
+        -68.33869934082031,
+        -0.3043327331542969,
+        3.0040125846862793
+      ],
+      "nearest_source_scan_xy_m": 3.32,
+      "nearest_stop_scan_xyz": [
+        -68.33869934082031,
+        -0.3043327331542969,
+        3.0040125846862793
+      ],
+      "nearest_stop_scan_xy_m": 3.32,
+      "ground_z_world_m": -0.62
+    },
+    {
+      "id": 16,
+      "source_xy": [
+        -64.87,
+        3.25
+      ],
+      "stop_xyz": [
+        -64.87,
+        3.25,
+        -0.62
+      ],
+      "source_low_scan_clearance_m": 13.216,
+      "stop_low_scan_clearance_m": 13.216,
+      "ground_band_points_1m": 0,
+      "ground_band_points_3m": 0,
+      "median_ground_band_z_m": null,
+      "xy_status": "identity_xy_by_user",
+      "nearest_source_scan_xyz": [
+        -63.107948303222656,
+        6.493112564086914,
+        3.860231637954712
+      ],
+      "nearest_source_scan_xy_m": 3.691,
+      "nearest_stop_scan_xyz": [
+        -63.107948303222656,
+        6.493112564086914,
+        3.860231637954712
+      ],
+      "nearest_stop_scan_xy_m": 3.691,
+      "ground_z_world_m": -0.62
+    },
+    {
+      "id": 17,
+      "source_xy": [
+        -58.4,
+        4.72
+      ],
+      "stop_xyz": [
+        -58.4,
+        4.72,
+        -0.62
+      ],
+      "source_low_scan_clearance_m": 7.921,
+      "stop_low_scan_clearance_m": 7.921,
+      "ground_band_points_1m": 0,
+      "ground_band_points_3m": 0,
+      "median_ground_band_z_m": null,
+      "xy_status": "identity_xy_by_user",
+      "nearest_source_scan_xyz": [
+        -57.52700424194336,
+        5.111244201660156,
+        3.7375998497009277
+      ],
+      "nearest_source_scan_xy_m": 0.957,
+      "nearest_stop_scan_xyz": [
+        -57.52700424194336,
+        5.111244201660156,
+        3.7375998497009277
+      ],
+      "nearest_stop_scan_xy_m": 0.957,
+      "ground_z_world_m": -0.62
+    },
+    {
+      "id": 18,
+      "source_xy": [
+        -48.53,
+        5.49
+      ],
+      "stop_xyz": [
+        -48.53,
+        5.49,
+        -0.62
+      ],
+      "source_low_scan_clearance_m": 3.01,
+      "stop_low_scan_clearance_m": 3.01,
+      "ground_band_points_1m": 5,
+      "ground_band_points_3m": 24,
+      "median_ground_band_z_m": -0.538,
+      "xy_status": "identity_xy_by_user",
+      "nearest_source_scan_xyz": [
+        -48.60521697998047,
+        6.189458847045898,
+        2.5364902019500732
+      ],
+      "nearest_source_scan_xy_m": 0.703,
+      "nearest_stop_scan_xyz": [
+        -48.60521697998047,
+        6.189458847045898,
+        2.5364902019500732
+      ],
+      "nearest_stop_scan_xy_m": 0.703,
+      "ground_z_world_m": -0.62
+    },
+    {
+      "id": 19,
+      "source_xy": [
+        -50.16,
+        7.96
+      ],
+      "stop_xyz": [
+        -50.16,
+        7.96,
+        -0.62
+      ],
+      "source_low_scan_clearance_m": 1.746,
+      "stop_low_scan_clearance_m": 1.746,
+      "ground_band_points_1m": 0,
+      "ground_band_points_3m": 43,
+      "median_ground_band_z_m": -0.611,
+      "xy_status": "identity_xy_by_user",
+      "nearest_source_scan_xyz": [
+        -50.36619567871094,
+        6.889829635620117,
+        -0.5332715511322021
+      ],
+      "nearest_source_scan_xy_m": 1.09,
+      "nearest_stop_scan_xyz": [
+        -50.36619567871094,
+        6.889829635620117,
+        -0.5332715511322021
+      ],
+      "nearest_stop_scan_xy_m": 1.09,
+      "ground_z_world_m": -0.62
+    },
+    {
+      "id": 20,
+      "source_xy": [
+        -34.42,
+        4.33
+      ],
+      "stop_xyz": [
+        -34.42,
+        4.33,
+        -0.62
+      ],
+      "source_low_scan_clearance_m": 1.332,
+      "stop_low_scan_clearance_m": 1.332,
+      "ground_band_points_1m": 0,
+      "ground_band_points_3m": 48,
+      "median_ground_band_z_m": -0.536,
+      "xy_status": "identity_xy_by_user",
+      "nearest_source_scan_xyz": [
+        -33.583229064941406,
+        4.885394096374512,
+        0.4300016164779663
+      ],
+      "nearest_source_scan_xy_m": 1.004,
+      "nearest_stop_scan_xyz": [
+        -33.583229064941406,
+        4.885394096374512,
+        0.4300016164779663
+      ],
+      "nearest_stop_scan_xy_m": 1.004,
+      "ground_z_world_m": -0.62
+    }
+  ],
+  "devices": [
+    {
+      "id": 3,
+      "kind": "inlet",
+      "anchor_xyz": [
+        -19.345,
+        13.195609816565243,
+        -0.62
+      ],
+      "target_xyz": [
+        -19.345,
+        13.195609816565243,
+        1.1099999999999999
+      ],
+      "nearby_points_050m": 0,
+      "nearby_points_100m": 0,
+      "nearest_scan_point_m": 1.569,
+      "xyz_status": "photo_guided_estimate"
+    },
+    {
+      "id": 4,
+      "kind": "horizontal_vessel",
+      "anchor_xyz": [
+        -28.395608929083316,
+        20.795957127525995,
+        -0.62
+      ],
+      "target_xyz": [
+        -28.395608929083316,
+        20.795957127525995,
+        0.87
+      ],
+      "nearby_points_050m": 0,
+      "nearby_points_100m": 0,
+      "nearest_scan_point_m": 1.623,
+      "xyz_status": "photo_guided_estimate"
+    },
+    {
+      "id": 6,
+      "kind": "panel",
+      "anchor_xyz": [
+        -36.95032288626845,
+        7.836999101647041,
+        -0.62
+      ],
+      "target_xyz": [
+        -36.95032288626845,
+        7.836999101647041,
+        0.4700000000000001
+      ],
+      "nearby_points_050m": 0,
+      "nearby_points_100m": 0,
+      "nearest_scan_point_m": 1.851,
+      "xyz_status": "photo_guided_estimate"
+    },
+    {
+      "id": 8,
+      "kind": "horizontal_vessel",
+      "anchor_xyz": [
+        -41.8355776002393,
+        14.192217460914359,
+        -0.62
+      ],
+      "target_xyz": [
+        -41.8355776002393,
+        14.192217460914359,
+        0.6900000000000001
+      ],
+      "nearby_points_050m": 0,
+      "nearby_points_100m": 0,
+      "nearest_scan_point_m": 3.691,
+      "xyz_status": "photo_guided_estimate"
+    },
+    {
+      "id": 9,
+      "kind": "panel",
+      "anchor_xyz": [
+        -43.88157995731111,
+        11.160051331474435,
+        -0.62
+      ],
+      "target_xyz": [
+        -43.88157995731111,
+        11.160051331474435,
+        0.4600000000000001
+      ],
+      "nearby_points_050m": 0,
+      "nearby_points_100m": 0,
+      "nearest_scan_point_m": 3.417,
+      "xyz_status": "photo_guided_estimate"
+    },
+    {
+      "id": 10,
+      "kind": "pipe",
+      "anchor_xyz": [
+        -40.37426068431001,
+        9.964804738999169,
+        -0.62
+      ],
+      "target_xyz": [
+        -40.37426068431001,
+        9.964804738999169,
+        0.62
+      ],
+      "nearby_points_050m": 0,
+      "nearby_points_100m": 0,
+      "nearest_scan_point_m": 2.998,
+      "xyz_status": "photo_guided_estimate"
+    },
+    {
+      "id": 11,
+      "kind": "panel",
+      "anchor_xyz": [
+        -46.14664549634959,
+        8.051757699016095,
+        -0.62
+      ],
+      "target_xyz": [
+        -46.14664549634959,
+        8.051757699016095,
+        0.4600000000000001
+      ],
+      "nearby_points_050m": 11,
+      "nearby_points_100m": 27,
+      "nearest_scan_point_m": 0.19,
+      "xyz_status": "photo_guided_estimate"
+    },
+    {
+      "id": 12,
+      "kind": "utility_wall",
+      "anchor_xyz": [
+        -47.12814158435556,
+        6.044891399720866,
+        -0.62
+      ],
+      "target_xyz": [
+        -47.12814158435556,
+        6.044891399720866,
+        0.8099999999999999
+      ],
+      "nearby_points_050m": 7,
+      "nearby_points_100m": 57,
+      "nearest_scan_point_m": 0.255,
+      "xyz_status": "photo_guided_estimate"
+    },
+    {
+      "id": 14,
+      "kind": "panel",
+      "anchor_xyz": [
+        -59.68,
+        14.74,
+        -0.33999999999999997
+      ],
+      "target_xyz": [
+        -59.68,
+        14.74,
+        0.93
+      ],
+      "nearby_points_050m": 0,
+      "nearby_points_100m": 0,
+      "nearest_scan_point_m": 5.325,
+      "xyz_status": "photo_guided_estimate"
+    },
+    {
+      "id": 15,
+      "kind": "pipe",
+      "anchor_xyz": [
+        -57.50141024876854,
+        12.646180822112143,
+        -0.33999999999999997
+      ],
+      "target_xyz": [
+        -57.50141024876854,
+        12.646180822112143,
+        1.02
+      ],
+      "nearby_points_050m": 0,
+      "nearby_points_100m": 0,
+      "nearest_scan_point_m": 2.863,
+      "xyz_status": "photo_guided_estimate"
+    },
+    {
+      "id": 16,
+      "kind": "pipe",
+      "anchor_xyz": [
+        -61.78571830131017,
+        12.904225518323496,
+        -0.33999999999999997
+      ],
+      "target_xyz": [
+        -61.78571830131017,
+        12.904225518323496,
+        1.02
+      ],
+      "nearby_points_050m": 0,
+      "nearby_points_100m": 0,
+      "nearest_scan_point_m": 3.047,
+      "xyz_status": "photo_guided_estimate"
+    },
+    {
+      "id": 18,
+      "kind": "pipe",
+      "anchor_xyz": [
+        -63.86490481287456,
+        13.939695390312782,
+        -0.62
+      ],
+      "target_xyz": [
+        -63.86490481287456,
+        13.939695390312782,
+        0.62
+      ],
+      "nearby_points_050m": 0,
+      "nearby_points_100m": 0,
+      "nearest_scan_point_m": 3.328,
+      "xyz_status": "photo_guided_estimate"
+    },
+    {
+      "id": 19,
+      "kind": "pipe",
+      "anchor_xyz": [
+        -65.82512810051965,
+        11.800487052511748,
+        -0.62
+      ],
+      "target_xyz": [
+        -65.82512810051965,
+        11.800487052511748,
+        0.62
+      ],
+      "nearby_points_050m": 0,
+      "nearby_points_100m": 5,
+      "nearest_scan_point_m": 0.554,
+      "xyz_status": "photo_guided_estimate"
+    },
+    {
+      "id": 20,
+      "kind": "pump",
+      "anchor_xyz": [
+        -72.24014053480576,
+        -0.09964969885969976,
+        -0.62
+      ],
+      "target_xyz": [
+        -72.24014053480576,
+        -0.09964969885969976,
+        0.62
+      ],
+      "nearby_points_050m": 0,
+      "nearby_points_100m": 0,
+      "nearest_scan_point_m": 4.514,
+      "xyz_status": "photo_guided_estimate"
+    },
+    {
+      "id": 21,
+      "kind": "horizontal_vessel",
+      "anchor_xyz": [
+        -76.51335367035095,
+        3.761293027807589,
+        -0.62
+      ],
+      "target_xyz": [
+        -76.51335367035095,
+        3.761293027807589,
+        0.62
+      ],
+      "nearby_points_050m": 0,
+      "nearby_points_100m": 0,
+      "nearest_scan_point_m": 2.422,
+      "xyz_status": "photo_guided_estimate"
+    },
+    {
+      "id": 22,
+      "kind": "pipe_rack",
+      "anchor_xyz": [
+        -73.51913168815763,
+        4.586852548883856,
+        -0.62
+      ],
+      "target_xyz": [
+        -73.51913168815763,
+        4.586852548883856,
+        0.4600000000000001
+      ],
+      "nearby_points_050m": 0,
+      "nearby_points_100m": 0,
+      "nearest_scan_point_m": 4.417,
+      "xyz_status": "photo_guided_estimate"
+    },
+    {
+      "id": 23,
+      "kind": "tank_section",
+      "anchor_xyz": [
+        -69.59639800721581,
+        5.441777399350554,
+        -0.62
+      ],
+      "target_xyz": [
+        -69.59639800721581,
+        5.441777399350554,
+        1.23
+      ],
+      "nearby_points_050m": 0,
+      "nearby_points_100m": 0,
+      "nearest_scan_point_m": 6.144,
+      "xyz_status": "photo_guided_estimate"
+    },
+    {
+      "id": 24,
+      "kind": "pipe",
+      "anchor_xyz": [
+        -64.83160470583798,
+        1.050335070655939,
+        -0.62
+      ],
+      "target_xyz": [
+        -64.83160470583798,
+        1.050335070655939,
+        0.62
+      ],
+      "nearby_points_050m": 0,
+      "nearby_points_100m": 0,
+      "nearest_scan_point_m": 3.295,
+      "xyz_status": "photo_guided_estimate"
+    },
+    {
+      "id": 25,
+      "kind": "pipe",
+      "anchor_xyz": [
+        -58.439267914483885,
+        2.4703426858981192,
+        -0.62
+      ],
+      "target_xyz": [
+        -58.439267914483885,
+        2.4703426858981192,
+        0.62
+      ],
+      "nearby_points_050m": 0,
+      "nearby_points_100m": 0,
+      "nearest_scan_point_m": 4.186,
+      "xyz_status": "photo_guided_estimate"
+    },
+    {
+      "id": 26,
+      "kind": "tank_section",
+      "anchor_xyz": [
+        -48.258225995504105,
+        2.9042430720424894,
+        -0.62
+      ],
+      "target_xyz": [
+        -48.258225995504105,
+        2.9042430720424894,
+        1.02
+      ],
+      "nearby_points_050m": 0,
+      "nearby_points_100m": 0,
+      "nearest_scan_point_m": 3.257,
+      "xyz_status": "photo_guided_estimate"
+    },
+    {
+      "id": 27,
+      "kind": "pipe",
+      "anchor_xyz": [
+        -51.91,
+        7.96,
+        -0.62
+      ],
+      "target_xyz": [
+        -51.91,
+        7.96,
+        0.62
+      ],
+      "nearby_points_050m": 0,
+      "nearby_points_100m": 13,
+      "nearest_scan_point_m": 0.763,
+      "xyz_status": "photo_guided_estimate"
+    },
+    {
+      "id": 28,
+      "kind": "fire_manifold",
+      "anchor_xyz": [
+        -32.26807527838563,
+        3.8725942802009294,
+        -0.62
+      ],
+      "target_xyz": [
+        -32.26807527838563,
+        3.8725942802009294,
+        0.62
+      ],
+      "nearby_points_050m": 0,
+      "nearby_points_100m": 15,
+      "nearest_scan_point_m": 0.631,
+      "xyz_status": "photo_guided_estimate"
+    }
+  ]
+}

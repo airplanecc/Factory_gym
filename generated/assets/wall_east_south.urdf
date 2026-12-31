@@ -1,0 +1,129 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="wall_east_south">
+  <link name="base">
+    <inertial>
+      <mass value="0.01" />
+      <inertia ixx="0.00001" iyy="0.00001" izz="0.00001" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="wall">
+      <origin xyz="8.1812285 0 1.695" rpy="0 0 0" />
+      <geometry>
+        <box size="16.362457 0.32 3.39" />
+      </geometry>
+      <material name="wall_paint">
+        <color rgba="0.6 0.59 0.55 1" />
+      </material>
+    </visual>
+    <collision name="wall">
+      <origin xyz="8.1812285 0 1.695" rpy="0 0 0" />
+      <geometry>
+        <box size="16.362457 0.32 3.39" />
+      </geometry>
+    </collision>
+    <visual name="coping">
+      <origin xyz="8.1812285 0 3.47" rpy="0 0 0" />
+      <geometry>
+        <box size="16.362457 0.44 0.16" />
+      </geometry>
+      <material name="coping_paint">
+        <color rgba="0.64 0.68 0.68 1" />
+      </material>
+    </visual>
+    <collision name="coping">
+      <origin xyz="8.1812285 0 3.47" rpy="0 0 0" />
+      <geometry>
+        <box size="16.362457 0.44 0.16" />
+      </geometry>
+    </collision>
+    <visual name="plinth">
+      <origin xyz="8.1812285 0 0.22" rpy="0 0 0" />
+      <geometry>
+        <box size="16.362457 0.46 0.44" />
+      </geometry>
+      <material name="plinth_paint">
+        <color rgba="0.53 0.52 0.47 1" />
+      </material>
+    </visual>
+    <collision name="plinth">
+      <origin xyz="8.1812285 0 0.22" rpy="0 0 0" />
+      <geometry>
+        <box size="16.362457 0.46 0.44" />
+      </geometry>
+    </collision>
+    <visual name="pier_0">
+      <origin xyz="0.12 0 1.73" rpy="0 0 0" />
+      <geometry>
+        <box size="0.25 0.53 3.46" />
+      </geometry>
+      <material name="pier_0_paint">
+        <color rgba="0.53 0.52 0.47 1" />
+      </material>
+    </visual>
+    <collision name="pier_0">
+      <origin xyz="0.12 0 1.73" rpy="0 0 0" />
+      <geometry>
+        <box size="0.25 0.53 3.46" />
+      </geometry>
+    </collision>
+    <visual name="pier_1">
+      <origin xyz="4.1506143 0 1.73" rpy="0 0 0" />
+      <geometry>
+        <box size="0.25 0.53 3.46" />
+      </geometry>
+      <material name="pier_1_paint">
+        <color rgba="0.53 0.52 0.47 1" />
+      </material>
+    </visual>
+    <collision name="pier_1">
+      <origin xyz="4.1506143 0 1.73" rpy="0 0 0" />
+      <geometry>
+        <box size="0.25 0.53 3.46" />
+      </geometry>
+    </collision>
+    <visual name="pier_2">
+      <origin xyz="8.1812285 0 1.73" rpy="0 0 0" />
+      <geometry>
+        <box size="0.25 0.53 3.46" />
+      </geometry>
+      <material name="pier_2_paint">
+        <color rgba="0.53 0.52 0.47 1" />
+      </material>
+    </visual>
+    <collision name="pier_2">
+      <origin xyz="8.1812285 0 1.73" rpy="0 0 0" />
+      <geometry>
+        <box size="0.25 0.53 3.46" />
+      </geometry>
+    </collision>
+    <visual name="pier_3">
+      <origin xyz="12.211843 0 1.73" rpy="0 0 0" />
+      <geometry>
+        <box size="0.25 0.53 3.46" />
+      </geometry>
+      <material name="pier_3_paint">
+        <color rgba="0.53 0.52 0.47 1" />
+      </material>
+    </visual>
+    <collision name="pier_3">
+      <origin xyz="12.211843 0 1.73" rpy="0 0 0" />
+      <geometry>
+        <box size="0.25 0.53 3.46" />
+      </geometry>
+    </collision>
+    <visual name="pier_4">
+      <origin xyz="16.242457 0 1.73" rpy="0 0 0" />
+      <geometry>
+        <box size="0.25 0.53 3.46" />
+      </geometry>
+      <material name="pier_4_paint">
+        <color rgba="0.53 0.52 0.47 1" />
+      </material>
+    </visual>
+    <collision name="pier_4">
+      <origin xyz="16.242457 0 1.73" rpy="0 0 0" />
+      <geometry>
+        <box size="0.25 0.53 3.46" />
+      </geometry>
+    </collision>
+  </link>
+</robot>

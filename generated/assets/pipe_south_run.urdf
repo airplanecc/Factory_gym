@@ -1,0 +1,189 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="pipe_south_run">
+  <link name="base">
+    <inertial>
+      <mass value="0.01" />
+      <inertia ixx="0.00001" iyy="0.00001" izz="0.00001" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="run">
+      <origin xyz="7.7369245 0 2.27" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.15" length="15.47384890710776" />
+      </geometry>
+      <material name="run_paint">
+        <color rgba="0.64 0.68 0.68 1" />
+      </material>
+    </visual>
+    <collision name="run">
+      <origin xyz="7.7369245 0 2.27" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.15" length="15.47384890710776" />
+      </geometry>
+    </collision>
+    <visual name="coupling_0">
+      <origin xyz="0.17 0 2.27" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.2" length="0.13" />
+      </geometry>
+      <material name="coupling_0_paint">
+        <color rgba="0.28 0.36 0.39 1" />
+      </material>
+    </visual>
+    <collision name="coupling_0">
+      <origin xyz="0.17 0 2.27" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.2" length="0.13" />
+      </geometry>
+    </collision>
+    <visual name="coupling_1">
+      <origin xyz="3.9534622 0 2.27" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.2" length="0.13" />
+      </geometry>
+      <material name="coupling_1_paint">
+        <color rgba="0.28 0.36 0.39 1" />
+      </material>
+    </visual>
+    <collision name="coupling_1">
+      <origin xyz="3.9534622 0 2.27" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.2" length="0.13" />
+      </geometry>
+    </collision>
+    <visual name="post_1">
+      <origin xyz="3.9534622 0.15 1.06" rpy="0 0 0" />
+      <geometry>
+        <box size="0.19 0.22 2.12" />
+      </geometry>
+      <material name="post_1_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="post_1">
+      <origin xyz="3.9534622 0.15 1.06" rpy="0 0 0" />
+      <geometry>
+        <box size="0.19 0.22 2.12" />
+      </geometry>
+    </collision>
+    <visual name="foot_1">
+      <origin xyz="3.9534622 0.15 0.09" rpy="0 0 0" />
+      <geometry>
+        <box size="0.46 0.48 0.18" />
+      </geometry>
+      <material name="foot_1_paint">
+        <color rgba="0.53 0.52 0.47 1" />
+      </material>
+    </visual>
+    <collision name="foot_1">
+      <origin xyz="3.9534622 0.15 0.09" rpy="0 0 0" />
+      <geometry>
+        <box size="0.46 0.48 0.18" />
+      </geometry>
+    </collision>
+    <visual name="coupling_2">
+      <origin xyz="7.7369245 0 2.27" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.2" length="0.13" />
+      </geometry>
+      <material name="coupling_2_paint">
+        <color rgba="0.28 0.36 0.39 1" />
+      </material>
+    </visual>
+    <collision name="coupling_2">
+      <origin xyz="7.7369245 0 2.27" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.2" length="0.13" />
+      </geometry>
+    </collision>
+    <visual name="post_2">
+      <origin xyz="7.7369245 0.15 1.06" rpy="0 0 0" />
+      <geometry>
+        <box size="0.19 0.22 2.12" />
+      </geometry>
+      <material name="post_2_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="post_2">
+      <origin xyz="7.7369245 0.15 1.06" rpy="0 0 0" />
+      <geometry>
+        <box size="0.19 0.22 2.12" />
+      </geometry>
+    </collision>
+    <visual name="foot_2">
+      <origin xyz="7.7369245 0.15 0.09" rpy="0 0 0" />
+      <geometry>
+        <box size="0.46 0.48 0.18" />
+      </geometry>
+      <material name="foot_2_paint">
+        <color rgba="0.53 0.52 0.47 1" />
+      </material>
+    </visual>
+    <collision name="foot_2">
+      <origin xyz="7.7369245 0.15 0.09" rpy="0 0 0" />
+      <geometry>
+        <box size="0.46 0.48 0.18" />
+      </geometry>
+    </collision>
+    <visual name="coupling_3">
+      <origin xyz="11.520387 0 2.27" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.2" length="0.13" />
+      </geometry>
+      <material name="coupling_3_paint">
+        <color rgba="0.28 0.36 0.39 1" />
+      </material>
+    </visual>
+    <collision name="coupling_3">
+      <origin xyz="11.520387 0 2.27" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.2" length="0.13" />
+      </geometry>
+    </collision>
+    <visual name="post_3">
+      <origin xyz="11.520387 0.15 1.06" rpy="0 0 0" />
+      <geometry>
+        <box size="0.19 0.22 2.12" />
+      </geometry>
+      <material name="post_3_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="post_3">
+      <origin xyz="11.520387 0.15 1.06" rpy="0 0 0" />
+      <geometry>
+        <box size="0.19 0.22 2.12" />
+      </geometry>
+    </collision>
+    <visual name="foot_3">
+      <origin xyz="11.520387 0.15 0.09" rpy="0 0 0" />
+      <geometry>
+        <box size="0.46 0.48 0.18" />
+      </geometry>
+      <material name="foot_3_paint">
+        <color rgba="0.53 0.52 0.47 1" />
+      </material>
+    </visual>
+    <collision name="foot_3">
+      <origin xyz="11.520387 0.15 0.09" rpy="0 0 0" />
+      <geometry>
+        <box size="0.46 0.48 0.18" />
+      </geometry>
+    </collision>
+    <visual name="coupling_4">
+      <origin xyz="15.303849 0 2.27" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.2" length="0.13" />
+      </geometry>
+      <material name="coupling_4_paint">
+        <color rgba="0.28 0.36 0.39 1" />
+      </material>
+    </visual>
+    <collision name="coupling_4">
+      <origin xyz="15.303849 0 2.27" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.2" length="0.13" />
+      </geometry>
+    </collision>
+  </link>
+</robot>

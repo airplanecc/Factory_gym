@@ -1,0 +1,492 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="nanhua">
+  <link name="base_link">
+    <inertial>
+      <origin xyz="0 0 0.222" />
+      <mass value="104" />
+      <inertia ixx="5.1" iyy="10.3" izz="12.6" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <collision>
+      <origin xyz="0 0 0.157" />
+      <geometry>
+        <box size="0.936 0.46 0.368" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0 0.411" />
+      <geometry>
+        <box size="0.994 0.644 0.138" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.142 0 0.515" />
+      <geometry>
+        <box size="0.61 0.383 0.07" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 -0.291 0.264" />
+      <geometry>
+        <box size="0.968 0.129 0.208" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.535 0 0.062" />
+      <geometry>
+        <box size="0.065 0.666 0.058" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0.291 0.264" />
+      <geometry>
+        <box size="0.968 0.129 0.208" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.535 0 0.062" />
+      <geometry>
+        <box size="0.065 0.666 0.058" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.491 0 0.169" />
+      <geometry>
+        <box size="0.066 0.373 0.2" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.486 0 0.213" />
+      <geometry>
+        <box size="0.054 0.258 0.21" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.389 0 0.604" />
+      <geometry>
+        <box size="0.141 0.141 0.108" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.315 -0.201 0.48" />
+      <geometry>
+        <mesh filename="meshes/beacon_convex.obj" />
+      </geometry>
+    </collision>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/base_black.obj" />
+      </geometry>
+      <material name="black">
+        <color rgba="0.0941176471 0.105882353 0.129411765 1" />
+      </material>
+    </visual>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/base_deck.obj" />
+      </geometry>
+      <material name="deck">
+        <color rgba="0.203921569 0.231372549 0.270588235 1" />
+      </material>
+    </visual>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/base_red.obj" />
+      </geometry>
+      <material name="red">
+        <color rgba="0.807843137 0.062745098 0.160784314 1" />
+      </material>
+    </visual>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/base_steel.obj" />
+      </geometry>
+      <material name="steel">
+        <color rgba="0.745098039 0.768627451 0.784313725 1" />
+      </material>
+    </visual>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/base_green.obj" />
+      </geometry>
+      <material name="green">
+        <color rgba="0 0.729411765 0.403921569 1" />
+      </material>
+    </visual>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/base_rim.obj" />
+      </geometry>
+      <material name="rim">
+        <color rgba="0.647058824 0.392156863 0.219607843 1" />
+      </material>
+    </visual>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/base_blue.obj" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0.0235294118 0.270588235 0.517647059 1" />
+      </material>
+    </visual>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/base_yellow.obj" />
+      </geometry>
+      <material name="yellow">
+        <color rgba="1 0.650980392 0.062745098 1" />
+      </material>
+    </visual>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/base_white.obj" />
+      </geometry>
+      <material name="white">
+        <color rgba="0.929411765 0.949019608 0.980392157 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="front_left_wheel">
+    <inertial>
+      <origin xyz="0 0 0" />
+      <mass value="7" />
+      <inertia ixx="0.047" iyy="0.081" izz="0.047" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <collision>
+      <origin xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/wheel_convex.obj" />
+      </geometry>
+    </collision>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/front_left_wheel_rubber.obj" />
+      </geometry>
+      <material name="rubber">
+        <color rgba="0.160784314 0.160784314 0.176470588 1" />
+      </material>
+    </visual>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/front_left_wheel_black.obj" />
+      </geometry>
+      <material name="black">
+        <color rgba="0.0941176471 0.105882353 0.129411765 1" />
+      </material>
+    </visual>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/front_left_wheel_rim.obj" />
+      </geometry>
+      <material name="rim">
+        <color rgba="0.647058824 0.392156863 0.219607843 1" />
+      </material>
+    </visual>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/front_left_wheel_deck.obj" />
+      </geometry>
+      <material name="deck">
+        <color rgba="0.203921569 0.231372549 0.270588235 1" />
+      </material>
+    </visual>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/front_left_wheel_steel.obj" />
+      </geometry>
+      <material name="steel">
+        <color rgba="0.745098039 0.768627451 0.784313725 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="front_left_wheel_joint" type="continuous">
+    <parent link="base_link" />
+    <child link="front_left_wheel" />
+    <origin xyz="0.33 0.3 0" />
+    <axis xyz="0 1 0" />
+    <limit effort="65" velocity="14" />
+    <dynamics damping="0.15" friction="0" />
+  </joint>
+  <link name="front_right_wheel">
+    <inertial>
+      <origin xyz="0 0 0" />
+      <mass value="7" />
+      <inertia ixx="0.047" iyy="0.081" izz="0.047" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <collision>
+      <origin xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/wheel_convex.obj" />
+      </geometry>
+    </collision>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/front_right_wheel_rubber.obj" />
+      </geometry>
+      <material name="rubber">
+        <color rgba="0.160784314 0.160784314 0.176470588 1" />
+      </material>
+    </visual>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/front_right_wheel_black.obj" />
+      </geometry>
+      <material name="black">
+        <color rgba="0.0941176471 0.105882353 0.129411765 1" />
+      </material>
+    </visual>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/front_right_wheel_rim.obj" />
+      </geometry>
+      <material name="rim">
+        <color rgba="0.647058824 0.392156863 0.219607843 1" />
+      </material>
+    </visual>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/front_right_wheel_deck.obj" />
+      </geometry>
+      <material name="deck">
+        <color rgba="0.203921569 0.231372549 0.270588235 1" />
+      </material>
+    </visual>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/front_right_wheel_steel.obj" />
+      </geometry>
+      <material name="steel">
+        <color rgba="0.745098039 0.768627451 0.784313725 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="front_right_wheel_joint" type="continuous">
+    <parent link="base_link" />
+    <child link="front_right_wheel" />
+    <origin xyz="0.33 -0.3 0" />
+    <axis xyz="0 1 0" />
+    <limit effort="65" velocity="14" />
+    <dynamics damping="0.15" friction="0" />
+  </joint>
+  <link name="rear_left_wheel">
+    <inertial>
+      <origin xyz="0 0 0" />
+      <mass value="7" />
+      <inertia ixx="0.047" iyy="0.081" izz="0.047" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <collision>
+      <origin xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/wheel_convex.obj" />
+      </geometry>
+    </collision>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/rear_left_wheel_rubber.obj" />
+      </geometry>
+      <material name="rubber">
+        <color rgba="0.160784314 0.160784314 0.176470588 1" />
+      </material>
+    </visual>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/rear_left_wheel_black.obj" />
+      </geometry>
+      <material name="black">
+        <color rgba="0.0941176471 0.105882353 0.129411765 1" />
+      </material>
+    </visual>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/rear_left_wheel_rim.obj" />
+      </geometry>
+      <material name="rim">
+        <color rgba="0.647058824 0.392156863 0.219607843 1" />
+      </material>
+    </visual>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/rear_left_wheel_deck.obj" />
+      </geometry>
+      <material name="deck">
+        <color rgba="0.203921569 0.231372549 0.270588235 1" />
+      </material>
+    </visual>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/rear_left_wheel_steel.obj" />
+      </geometry>
+      <material name="steel">
+        <color rgba="0.745098039 0.768627451 0.784313725 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="rear_left_wheel_joint" type="continuous">
+    <parent link="base_link" />
+    <child link="rear_left_wheel" />
+    <origin xyz="-0.33 0.3 0" />
+    <axis xyz="0 1 0" />
+    <limit effort="65" velocity="14" />
+    <dynamics damping="0.15" friction="0" />
+  </joint>
+  <link name="rear_right_wheel">
+    <inertial>
+      <origin xyz="0 0 0" />
+      <mass value="7" />
+      <inertia ixx="0.047" iyy="0.081" izz="0.047" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <collision>
+      <origin xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/wheel_convex.obj" />
+      </geometry>
+    </collision>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/rear_right_wheel_rubber.obj" />
+      </geometry>
+      <material name="rubber">
+        <color rgba="0.160784314 0.160784314 0.176470588 1" />
+      </material>
+    </visual>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/rear_right_wheel_black.obj" />
+      </geometry>
+      <material name="black">
+        <color rgba="0.0941176471 0.105882353 0.129411765 1" />
+      </material>
+    </visual>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/rear_right_wheel_rim.obj" />
+      </geometry>
+      <material name="rim">
+        <color rgba="0.647058824 0.392156863 0.219607843 1" />
+      </material>
+    </visual>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/rear_right_wheel_deck.obj" />
+      </geometry>
+      <material name="deck">
+        <color rgba="0.203921569 0.231372549 0.270588235 1" />
+      </material>
+    </visual>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/rear_right_wheel_steel.obj" />
+      </geometry>
+      <material name="steel">
+        <color rgba="0.745098039 0.768627451 0.784313725 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="rear_right_wheel_joint" type="continuous">
+    <parent link="base_link" />
+    <child link="rear_right_wheel" />
+    <origin xyz="-0.33 -0.3 0" />
+    <axis xyz="0 1 0" />
+    <limit effort="65" velocity="14" />
+    <dynamics damping="0.15" friction="0" />
+  </joint>
+  <link name="turret_link">
+    <inertial>
+      <origin xyz="0 0 0.154" />
+      <mass value="11" />
+      <inertia ixx="0.12" iyy="0.12" izz="0.047" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <collision>
+      <origin xyz="0 0 0.166" />
+      <geometry>
+        <box size="0.168 0.168 0.332" />
+      </geometry>
+    </collision>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/mast_steel.obj" />
+      </geometry>
+      <material name="steel">
+        <color rgba="0.745098039 0.768627451 0.784313725 1" />
+      </material>
+    </visual>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/mast_black.obj" />
+      </geometry>
+      <material name="black">
+        <color rgba="0.0941176471 0.105882353 0.129411765 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="pan_joint" type="revolute">
+    <parent link="base_link" />
+    <child link="turret_link" />
+    <origin xyz="0 0 0.57" />
+    <axis xyz="0 0 1" />
+    <limit effort="22" velocity="1.5" lower="-3.14159" upper="3.14159" />
+    <dynamics damping="0.15" friction="0" />
+  </joint>
+  <link name="sensor_link">
+    <inertial>
+      <origin xyz="0.012 0 0" />
+      <mass value="8" />
+      <inertia ixx="0.35" iyy="0.079" izz="0.31" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <collision>
+      <origin xyz="0.005 -0.186 0" />
+      <geometry>
+        <box size="0.13 0.122 0.29" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.125 -0.186 -0.031" />
+      <geometry>
+        <box size="0.106 0.086 0.082" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.005 0.186 0" />
+      <geometry>
+        <box size="0.13 0.122 0.29" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.125 0.186 -0.031" />
+      <geometry>
+        <box size="0.106 0.086 0.082" />
+      </geometry>
+    </collision>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/pod_steel.obj" />
+      </geometry>
+      <material name="steel">
+        <color rgba="0.745098039 0.768627451 0.784313725 1" />
+      </material>
+    </visual>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/pod_black.obj" />
+      </geometry>
+      <material name="black">
+        <color rgba="0.0941176471 0.105882353 0.129411765 1" />
+      </material>
+    </visual>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/pod_deck.obj" />
+      </geometry>
+      <material name="deck">
+        <color rgba="0.203921569 0.231372549 0.270588235 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="tilt_joint" type="revolute">
+    <parent link="turret_link" />
+    <child link="sensor_link" />
+    <origin xyz="0 0 0.165" />
+    <axis xyz="0 1 0" />
+    <limit effort="16" velocity="1" lower="-0.785398" upper="0.785398" />
+    <dynamics damping="0.15" friction="0" />
+  </joint>
+</robot>

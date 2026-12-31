@@ -1,0 +1,372 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="device_20">
+  <link name="base">
+    <inertial>
+      <mass value="0.01" />
+      <inertia ixx="0.00001" iyy="0.00001" izz="0.00001" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="plinth">
+      <origin xyz="0.5 0 0.105" rpy="0 0 0" />
+      <geometry>
+        <box size="0.95 1.46 0.21" />
+      </geometry>
+      <material name="plinth_paint">
+        <color rgba="0.53 0.52 0.47 1" />
+      </material>
+    </visual>
+    <collision name="plinth">
+      <origin xyz="0.5 0 0.105" rpy="0 0 0" />
+      <geometry>
+        <box size="0.95 1.46 0.21" />
+      </geometry>
+    </collision>
+    <visual name="pump_body">
+      <origin xyz="0.39 -0.23 0.62" rpy="-1.5707963 0 0" />
+      <geometry>
+        <cylinder radius="0.39" length="0.6" />
+      </geometry>
+      <material name="pump_body_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="pump_body">
+      <origin xyz="0.39 -0.23 0.62" rpy="-1.5707963 0 0" />
+      <geometry>
+        <cylinder radius="0.39" length="0.6" />
+      </geometry>
+    </collision>
+    <visual name="motor">
+      <origin xyz="0.39 0.46 0.55" rpy="-1.5707963 0 0" />
+      <geometry>
+        <cylinder radius="0.26" length="0.63" />
+      </geometry>
+      <material name="motor_paint">
+        <color rgba="0.28 0.36 0.39 1" />
+      </material>
+    </visual>
+    <collision name="motor">
+      <origin xyz="0.39 0.46 0.55" rpy="-1.5707963 0 0" />
+      <geometry>
+        <cylinder radius="0.26" length="0.63" />
+      </geometry>
+    </collision>
+    <visual name="intake">
+      <origin xyz="0.68 -0.55 0.54" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.17" length="0.9" />
+      </geometry>
+      <material name="intake_paint">
+        <color rgba="0.64 0.68 0.68 1" />
+      </material>
+    </visual>
+    <collision name="intake">
+      <origin xyz="0.68 -0.55 0.54" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.17" length="0.9" />
+      </geometry>
+    </collision>
+    <visual name="outlet">
+      <origin xyz="0.58 -0.34 0.93" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.15" length="0.99" />
+      </geometry>
+      <material name="outlet_paint">
+        <color rgba="0.64 0.68 0.68 1" />
+      </material>
+    </visual>
+    <collision name="outlet">
+      <origin xyz="0.58 -0.34 0.93" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.15" length="0.99" />
+      </geometry>
+    </collision>
+    <visual name="outlet_flange">
+      <origin xyz="0.58 -0.34 1.34" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.2" length="0.067" />
+      </geometry>
+      <material name="outlet_flange_paint">
+        <color rgba="0.28 0.36 0.39 1" />
+      </material>
+    </visual>
+    <collision name="outlet_flange">
+      <origin xyz="0.58 -0.34 1.34" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.2" length="0.067" />
+      </geometry>
+    </collision>
+    <visual name="motor_fin_0">
+      <origin xyz="0.39 0.24 0.55" rpy="-1.5707963 0 0" />
+      <geometry>
+        <cylinder radius="0.274" length="0.02" />
+      </geometry>
+      <material name="motor_fin_0_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <visual name="motor_fin_1">
+      <origin xyz="0.39 0.32 0.55" rpy="-1.5707963 0 0" />
+      <geometry>
+        <cylinder radius="0.274" length="0.02" />
+      </geometry>
+      <material name="motor_fin_1_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <visual name="motor_fin_2">
+      <origin xyz="0.39 0.4 0.55" rpy="-1.5707963 0 0" />
+      <geometry>
+        <cylinder radius="0.274" length="0.02" />
+      </geometry>
+      <material name="motor_fin_2_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <visual name="motor_fin_3">
+      <origin xyz="0.39 0.48 0.55" rpy="-1.5707963 0 0" />
+      <geometry>
+        <cylinder radius="0.274" length="0.02" />
+      </geometry>
+      <material name="motor_fin_3_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <visual name="motor_fin_4">
+      <origin xyz="0.39 0.56 0.55" rpy="-1.5707963 0 0" />
+      <geometry>
+        <cylinder radius="0.274" length="0.02" />
+      </geometry>
+      <material name="motor_fin_4_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <visual name="motor_fin_5">
+      <origin xyz="0.39 0.64 0.55" rpy="-1.5707963 0 0" />
+      <geometry>
+        <cylinder radius="0.274" length="0.02" />
+      </geometry>
+      <material name="motor_fin_5_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <visual name="instrument_bracket">
+      <origin xyz="0.145 0 1.04" rpy="0 0 0" />
+      <geometry>
+        <box size="0.09 0.48 0.45" />
+      </geometry>
+      <material name="instrument_bracket_paint">
+        <color rgba="0.28 0.36 0.39 1" />
+      </material>
+    </visual>
+    <collision name="instrument_bracket">
+      <origin xyz="0.145 0 1.04" rpy="0 0 0" />
+      <geometry>
+        <box size="0.09 0.48 0.45" />
+      </geometry>
+    </collision>
+    <visual name="gauge_mount_0">
+      <origin xyz="0.09 0.135 1.24" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.028" length="0.18" />
+      </geometry>
+      <material name="gauge_mount_0_paint">
+        <color rgba="0.64 0.68 0.68 1" />
+      </material>
+    </visual>
+    <collision name="gauge_mount_0">
+      <origin xyz="0.09 0.135 1.24" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.028" length="0.18" />
+      </geometry>
+    </collision>
+    <visual name="gauge_mount_1">
+      <origin xyz="0.09 -0.135 1.24" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.028" length="0.18" />
+      </geometry>
+      <material name="gauge_mount_1_paint">
+        <color rgba="0.64 0.68 0.68 1" />
+      </material>
+    </visual>
+    <collision name="gauge_mount_1">
+      <origin xyz="0.09 -0.135 1.24" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.028" length="0.18" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="gauge_0_case">
+    <inertial>
+      <mass value="0.01" />
+      <inertia ixx="0.00001" iyy="0.00001" izz="0.00001" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="case">
+      <origin xyz="0.017 0 0" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.111" length="0.065" />
+      </geometry>
+      <material name="case_paint">
+        <color rgba="0.28 0.36 0.39 1" />
+      </material>
+    </visual>
+    <collision name="case">
+      <origin xyz="0.017 0 0" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.111" length="0.065" />
+      </geometry>
+    </collision>
+    <visual name="face_backing">
+      <origin xyz="-0.018 0 0" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.096" length="0.01" />
+      </geometry>
+      <material name="face_backing_paint">
+        <color rgba="0.9 0.9 0.83 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="gauge_0_case_fixed" type="fixed">
+    <origin xyz="0 0.135 1.24" />
+    <parent link="base" />
+    <child link="gauge_0_case" />
+  </joint>
+  <link name="gauge_0_dial">
+    <inertial>
+      <mass value="0.01" />
+      <inertia ixx="0.00001" iyy="0.00001" izz="0.00001" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="dial">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="dial.obj" />
+      </geometry>
+      <material name="dial_paint">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="gauge_0_dial_fixed" type="fixed">
+    <origin xyz="-0.024 0.135 1.24" />
+    <parent link="base" />
+    <child link="gauge_0_dial" />
+  </joint>
+  <link name="gauge_0_needle">
+    <inertial>
+      <mass value="0.01" />
+      <inertia ixx="0.00001" iyy="0.00001" izz="0.00001" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="pointer">
+      <origin xyz="0 0 0.028" rpy="0 0 0" />
+      <geometry>
+        <box size="0.003 0.006 0.106" />
+      </geometry>
+      <material name="pointer_paint">
+        <color rgba="0.63 0.1 0.07 1" />
+      </material>
+    </visual>
+    <visual name="hub">
+      <origin xyz="-0.001 0 0" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.011" length="0.005" />
+      </geometry>
+      <material name="hub_paint">
+        <color rgba="0.28 0.36 0.39 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="gauge_0_angle" type="revolute">
+    <origin xyz="-0.032 0.135 1.24" />
+    <parent link="base" />
+    <child link="gauge_0_needle" />
+    <axis xyz="1 0 0" />
+    <limit lower="-2.181661564992912" upper="2.181661564992912" effort="0.1" velocity="20" />
+    <dynamics damping="0.002" />
+  </joint>
+  <link name="gauge_1_case">
+    <inertial>
+      <mass value="0.01" />
+      <inertia ixx="0.00001" iyy="0.00001" izz="0.00001" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="case">
+      <origin xyz="0.017 0 0" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.111" length="0.065" />
+      </geometry>
+      <material name="case_paint">
+        <color rgba="0.28 0.36 0.39 1" />
+      </material>
+    </visual>
+    <collision name="case">
+      <origin xyz="0.017 0 0" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.111" length="0.065" />
+      </geometry>
+    </collision>
+    <visual name="face_backing">
+      <origin xyz="-0.018 0 0" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.096" length="0.01" />
+      </geometry>
+      <material name="face_backing_paint">
+        <color rgba="0.9 0.9 0.83 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="gauge_1_case_fixed" type="fixed">
+    <origin xyz="0 -0.135 1.24" />
+    <parent link="base" />
+    <child link="gauge_1_case" />
+  </joint>
+  <link name="gauge_1_dial">
+    <inertial>
+      <mass value="0.01" />
+      <inertia ixx="0.00001" iyy="0.00001" izz="0.00001" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="dial">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="dial.obj" />
+      </geometry>
+      <material name="dial_paint">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="gauge_1_dial_fixed" type="fixed">
+    <origin xyz="-0.024 -0.135 1.24" />
+    <parent link="base" />
+    <child link="gauge_1_dial" />
+  </joint>
+  <link name="gauge_1_needle">
+    <inertial>
+      <mass value="0.01" />
+      <inertia ixx="0.00001" iyy="0.00001" izz="0.00001" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="pointer">
+      <origin xyz="0 0 0.028" rpy="0 0 0" />
+      <geometry>
+        <box size="0.003 0.006 0.106" />
+      </geometry>
+      <material name="pointer_paint">
+        <color rgba="0.63 0.1 0.07 1" />
+      </material>
+    </visual>
+    <visual name="hub">
+      <origin xyz="-0.001 0 0" rpy="0 1.5707963 0" />
+      <geometry>
+        <cylinder radius="0.011" length="0.005" />
+      </geometry>
+      <material name="hub_paint">
+        <color rgba="0.28 0.36 0.39 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="gauge_1_angle" type="revolute">
+    <origin xyz="-0.032 -0.135 1.24" />
+    <parent link="base" />
+    <child link="gauge_1_needle" />
+    <axis xyz="1 0 0" />
+    <limit lower="-2.181661564992912" upper="2.181661564992912" effort="0.1" velocity="20" />
+    <dynamics damping="0.002" />
+  </joint>
+</robot>

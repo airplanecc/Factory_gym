@@ -1,0 +1,1269 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="tank_enclosure_2">
+  <link name="base">
+    <inertial>
+      <mass value="0.01" />
+      <inertia ixx="0.00001" iyy="0.00001" izz="0.00001" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="beam_0_0">
+      <origin xyz="2.9780641 6.3864791 2.07" rpy="0 0 2.7052603" />
+      <geometry>
+        <box size="8.286828283797073 .19 .22" />
+      </geometry>
+      <material name="beam_0_0_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="beam_0_0">
+      <origin xyz="2.9780641 6.3864791 2.07" rpy="0 0 2.7052603" />
+      <geometry>
+        <box size="8.286828283797073 .19 .22" />
+      </geometry>
+    </collision>
+    <visual name="beam_0_1">
+      <origin xyz="2.9780641 6.3864791 3.87" rpy="0 0 2.7052603" />
+      <geometry>
+        <box size="8.286828283797073 .19 .22" />
+      </geometry>
+      <material name="beam_0_1_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="beam_0_1">
+      <origin xyz="2.9780641 6.3864791 3.87" rpy="0 0 2.7052603" />
+      <geometry>
+        <box size="8.286828283797073 .19 .22" />
+      </geometry>
+    </collision>
+    <visual name="beam_0_2">
+      <origin xyz="2.9780641 6.3864791 6.03" rpy="0 0 2.7052603" />
+      <geometry>
+        <box size="8.286828283797073 .19 .22" />
+      </geometry>
+      <material name="beam_0_2_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="beam_0_2">
+      <origin xyz="2.9780641 6.3864791 6.03" rpy="0 0 2.7052603" />
+      <geometry>
+        <box size="8.286828283797073 .19 .22" />
+      </geometry>
+    </collision>
+    <visual name="beam_0_3">
+      <origin xyz="2.9780641 6.3864791 7.83" rpy="0 0 2.7052603" />
+      <geometry>
+        <box size="8.286828283797073 .19 .22" />
+      </geometry>
+      <material name="beam_0_3_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="beam_0_3">
+      <origin xyz="2.9780641 6.3864791 7.83" rpy="0 0 2.7052603" />
+      <geometry>
+        <box size="8.286828283797073 .19 .22" />
+      </geometry>
+    </collision>
+    <visual name="beam_0_4">
+      <origin xyz="2.9780641 6.3864791 9.92" rpy="0 0 2.7052603" />
+      <geometry>
+        <box size="8.286828283797073 .19 .22" />
+      </geometry>
+      <material name="beam_0_4_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="beam_0_4">
+      <origin xyz="2.9780641 6.3864791 9.92" rpy="0 0 2.7052603" />
+      <geometry>
+        <box size="8.286828283797073 .19 .22" />
+      </geometry>
+    </collision>
+    <visual name="post_0_0">
+      <origin xyz="6.6652995 4.667093 5.1" rpy="0 0 0" />
+      <geometry>
+        <box size="0.23 0.23 10.2" />
+      </geometry>
+      <material name="post_0_0_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="post_0_0">
+      <origin xyz="6.6652995 4.667093 5.1" rpy="0 0 0" />
+      <geometry>
+        <box size="0.23 0.23 10.2" />
+      </geometry>
+    </collision>
+    <visual name="foot_0_0">
+      <origin xyz="6.6652995 4.667093 0.12" rpy="0 0 0" />
+      <geometry>
+        <box size="0.66 0.66 0.24" />
+      </geometry>
+      <material name="foot_0_0_paint">
+        <color rgba="0.53 0.52 0.47 1" />
+      </material>
+    </visual>
+    <collision name="foot_0_0">
+      <origin xyz="6.6652995 4.667093 0.12" rpy="0 0 0" />
+      <geometry>
+        <box size="0.66 0.66 0.24" />
+      </geometry>
+    </collision>
+    <visual name="post_0_1">
+      <origin xyz="2.9780641 6.3864791 5.1" rpy="0 0 0" />
+      <geometry>
+        <box size="0.23 0.23 10.2" />
+      </geometry>
+      <material name="post_0_1_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="post_0_1">
+      <origin xyz="2.9780641 6.3864791 5.1" rpy="0 0 0" />
+      <geometry>
+        <box size="0.23 0.23 10.2" />
+      </geometry>
+    </collision>
+    <visual name="foot_0_1">
+      <origin xyz="2.9780641 6.3864791 0.12" rpy="0 0 0" />
+      <geometry>
+        <box size="0.66 0.66 0.24" />
+      </geometry>
+      <material name="foot_0_1_paint">
+        <color rgba="0.53 0.52 0.47 1" />
+      </material>
+    </visual>
+    <collision name="foot_0_1">
+      <origin xyz="2.9780641 6.3864791 0.12" rpy="0 0 0" />
+      <geometry>
+        <box size="0.66 0.66 0.24" />
+      </geometry>
+    </collision>
+    <visual name="deck_0">
+      <origin xyz="2.9780641 6.3864791 3.77" rpy="0 0 2.7052603" />
+      <geometry>
+        <box size="8.136828283797072 .66 .10" />
+      </geometry>
+      <material name="deck_0_paint">
+        <color rgba="0.28 0.36 0.39 1" />
+      </material>
+    </visual>
+    <collision name="deck_0">
+      <origin xyz="2.9780641 6.3864791 3.77" rpy="0 0 2.7052603" />
+      <geometry>
+        <box size="8.136828283797072 .66 .10" />
+      </geometry>
+    </collision>
+    <visual name="rail_0_0.52">
+      <origin xyz="2.9780641 6.3864791 4.39" rpy="0 1.5707963 2.7052603" />
+      <geometry>
+        <cylinder radius=".038" length="8.136828283797072" />
+      </geometry>
+      <material name="rail_0_0.52_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="rail_0_0.52">
+      <origin xyz="2.9780641 6.3864791 4.39" rpy="0 1.5707963 2.7052603" />
+      <geometry>
+        <cylinder radius=".038" length="8.136828283797072" />
+      </geometry>
+    </collision>
+    <visual name="rail_0_1.04">
+      <origin xyz="2.9780641 6.3864791 4.91" rpy="0 1.5707963 2.7052603" />
+      <geometry>
+        <cylinder radius=".038" length="8.136828283797072" />
+      </geometry>
+      <material name="rail_0_1.04_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="rail_0_1.04">
+      <origin xyz="2.9780641 6.3864791 4.91" rpy="0 1.5707963 2.7052603" />
+      <geometry>
+        <cylinder radius=".038" length="8.136828283797072" />
+      </geometry>
+    </collision>
+    <visual name="rail_post_0_0">
+      <origin xyz="6.6652995 4.667093 4.39" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.038" length="1.04" />
+      </geometry>
+      <material name="rail_post_0_0_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="rail_post_0_0">
+      <origin xyz="6.6652995 4.667093 4.39" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.038" length="1.04" />
+      </geometry>
+    </collision>
+    <visual name="rail_post_0_1">
+      <origin xyz="2.9780641 6.3864791 4.39" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.038" length="1.04" />
+      </geometry>
+      <material name="rail_post_0_1_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="rail_post_0_1">
+      <origin xyz="2.9780641 6.3864791 4.39" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.038" length="1.04" />
+      </geometry>
+    </collision>
+    <visual name="beam_1_0">
+      <origin xyz="-4.0418211 5.7723187 2.07" rpy="0 0 -2.5307274" />
+      <geometry>
+        <box size="8.286828283797073 .19 .22" />
+      </geometry>
+      <material name="beam_1_0_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="beam_1_0">
+      <origin xyz="-4.0418211 5.7723187 2.07" rpy="0 0 -2.5307274" />
+      <geometry>
+        <box size="8.286828283797073 .19 .22" />
+      </geometry>
+    </collision>
+    <visual name="beam_1_1">
+      <origin xyz="-4.0418211 5.7723187 3.87" rpy="0 0 -2.5307274" />
+      <geometry>
+        <box size="8.286828283797073 .19 .22" />
+      </geometry>
+      <material name="beam_1_1_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="beam_1_1">
+      <origin xyz="-4.0418211 5.7723187 3.87" rpy="0 0 -2.5307274" />
+      <geometry>
+        <box size="8.286828283797073 .19 .22" />
+      </geometry>
+    </collision>
+    <visual name="beam_1_2">
+      <origin xyz="-4.0418211 5.7723187 6.03" rpy="0 0 -2.5307274" />
+      <geometry>
+        <box size="8.286828283797073 .19 .22" />
+      </geometry>
+      <material name="beam_1_2_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="beam_1_2">
+      <origin xyz="-4.0418211 5.7723187 6.03" rpy="0 0 -2.5307274" />
+      <geometry>
+        <box size="8.286828283797073 .19 .22" />
+      </geometry>
+    </collision>
+    <visual name="beam_1_3">
+      <origin xyz="-4.0418211 5.7723187 7.83" rpy="0 0 -2.5307274" />
+      <geometry>
+        <box size="8.286828283797073 .19 .22" />
+      </geometry>
+      <material name="beam_1_3_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="beam_1_3">
+      <origin xyz="-4.0418211 5.7723187 7.83" rpy="0 0 -2.5307274" />
+      <geometry>
+        <box size="8.286828283797073 .19 .22" />
+      </geometry>
+    </collision>
+    <visual name="beam_1_4">
+      <origin xyz="-4.0418211 5.7723187 9.92" rpy="0 0 -2.5307274" />
+      <geometry>
+        <box size="8.286828283797073 .19 .22" />
+      </geometry>
+      <material name="beam_1_4_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="beam_1_4">
+      <origin xyz="-4.0418211 5.7723187 9.92" rpy="0 0 -2.5307274" />
+      <geometry>
+        <box size="8.286828283797073 .19 .22" />
+      </geometry>
+    </collision>
+    <visual name="post_1_0">
+      <origin xyz="-0.70917131 8.1058652 5.1" rpy="0 0 0" />
+      <geometry>
+        <box size="0.23 0.23 10.2" />
+      </geometry>
+      <material name="post_1_0_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="post_1_0">
+      <origin xyz="-0.70917131 8.1058652 5.1" rpy="0 0 0" />
+      <geometry>
+        <box size="0.23 0.23 10.2" />
+      </geometry>
+    </collision>
+    <visual name="foot_1_0">
+      <origin xyz="-0.70917131 8.1058652 0.12" rpy="0 0 0" />
+      <geometry>
+        <box size="0.66 0.66 0.24" />
+      </geometry>
+      <material name="foot_1_0_paint">
+        <color rgba="0.53 0.52 0.47 1" />
+      </material>
+    </visual>
+    <collision name="foot_1_0">
+      <origin xyz="-0.70917131 8.1058652 0.12" rpy="0 0 0" />
+      <geometry>
+        <box size="0.66 0.66 0.24" />
+      </geometry>
+    </collision>
+    <visual name="post_1_1">
+      <origin xyz="-4.0418211 5.7723187 5.1" rpy="0 0 0" />
+      <geometry>
+        <box size="0.23 0.23 10.2" />
+      </geometry>
+      <material name="post_1_1_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="post_1_1">
+      <origin xyz="-4.0418211 5.7723187 5.1" rpy="0 0 0" />
+      <geometry>
+        <box size="0.23 0.23 10.2" />
+      </geometry>
+    </collision>
+    <visual name="foot_1_1">
+      <origin xyz="-4.0418211 5.7723187 0.12" rpy="0 0 0" />
+      <geometry>
+        <box size="0.66 0.66 0.24" />
+      </geometry>
+      <material name="foot_1_1_paint">
+        <color rgba="0.53 0.52 0.47 1" />
+      </material>
+    </visual>
+    <collision name="foot_1_1">
+      <origin xyz="-4.0418211 5.7723187 0.12" rpy="0 0 0" />
+      <geometry>
+        <box size="0.66 0.66 0.24" />
+      </geometry>
+    </collision>
+    <visual name="deck_1">
+      <origin xyz="-4.0418211 5.7723187 3.77" rpy="0 0 -2.5307274" />
+      <geometry>
+        <box size="8.136828283797072 .66 .10" />
+      </geometry>
+      <material name="deck_1_paint">
+        <color rgba="0.28 0.36 0.39 1" />
+      </material>
+    </visual>
+    <collision name="deck_1">
+      <origin xyz="-4.0418211 5.7723187 3.77" rpy="0 0 -2.5307274" />
+      <geometry>
+        <box size="8.136828283797072 .66 .10" />
+      </geometry>
+    </collision>
+    <visual name="rail_1_0.52">
+      <origin xyz="-4.0418211 5.7723187 4.39" rpy="0 1.5707963 -2.5307274" />
+      <geometry>
+        <cylinder radius=".038" length="8.136828283797072" />
+      </geometry>
+      <material name="rail_1_0.52_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="rail_1_0.52">
+      <origin xyz="-4.0418211 5.7723187 4.39" rpy="0 1.5707963 -2.5307274" />
+      <geometry>
+        <cylinder radius=".038" length="8.136828283797072" />
+      </geometry>
+    </collision>
+    <visual name="rail_1_1.04">
+      <origin xyz="-4.0418211 5.7723187 4.91" rpy="0 1.5707963 -2.5307274" />
+      <geometry>
+        <cylinder radius=".038" length="8.136828283797072" />
+      </geometry>
+      <material name="rail_1_1.04_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="rail_1_1.04">
+      <origin xyz="-4.0418211 5.7723187 4.91" rpy="0 1.5707963 -2.5307274" />
+      <geometry>
+        <cylinder radius=".038" length="8.136828283797072" />
+      </geometry>
+    </collision>
+    <visual name="rail_post_1_0">
+      <origin xyz="-0.70917131 8.1058652 4.39" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.038" length="1.04" />
+      </geometry>
+      <material name="rail_post_1_0_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="rail_post_1_0">
+      <origin xyz="-0.70917131 8.1058652 4.39" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.038" length="1.04" />
+      </geometry>
+    </collision>
+    <visual name="rail_post_1_1">
+      <origin xyz="-4.0418211 5.7723187 4.39" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.038" length="1.04" />
+      </geometry>
+      <material name="rail_post_1_1_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="rail_post_1_1">
+      <origin xyz="-4.0418211 5.7723187 4.39" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.038" length="1.04" />
+      </geometry>
+    </collision>
+    <visual name="beam_2_0">
+      <origin xyz="-7.0198852 -0.61416037 2.07" rpy="0 0 -1.4835299" />
+      <geometry>
+        <box size="8.286828283797075 .19 .22" />
+      </geometry>
+      <material name="beam_2_0_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="beam_2_0">
+      <origin xyz="-7.0198852 -0.61416037 2.07" rpy="0 0 -1.4835299" />
+      <geometry>
+        <box size="8.286828283797075 .19 .22" />
+      </geometry>
+    </collision>
+    <visual name="beam_2_1">
+      <origin xyz="-7.0198852 -0.61416037 3.87" rpy="0 0 -1.4835299" />
+      <geometry>
+        <box size="8.286828283797075 .19 .22" />
+      </geometry>
+      <material name="beam_2_1_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="beam_2_1">
+      <origin xyz="-7.0198852 -0.61416037 3.87" rpy="0 0 -1.4835299" />
+      <geometry>
+        <box size="8.286828283797075 .19 .22" />
+      </geometry>
+    </collision>
+    <visual name="beam_2_2">
+      <origin xyz="-7.0198852 -0.61416037 6.03" rpy="0 0 -1.4835299" />
+      <geometry>
+        <box size="8.286828283797075 .19 .22" />
+      </geometry>
+      <material name="beam_2_2_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="beam_2_2">
+      <origin xyz="-7.0198852 -0.61416037 6.03" rpy="0 0 -1.4835299" />
+      <geometry>
+        <box size="8.286828283797075 .19 .22" />
+      </geometry>
+    </collision>
+    <visual name="beam_2_3">
+      <origin xyz="-7.0198852 -0.61416037 7.83" rpy="0 0 -1.4835299" />
+      <geometry>
+        <box size="8.286828283797075 .19 .22" />
+      </geometry>
+      <material name="beam_2_3_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="beam_2_3">
+      <origin xyz="-7.0198852 -0.61416037 7.83" rpy="0 0 -1.4835299" />
+      <geometry>
+        <box size="8.286828283797075 .19 .22" />
+      </geometry>
+    </collision>
+    <visual name="beam_2_4">
+      <origin xyz="-7.0198852 -0.61416037 9.92" rpy="0 0 -1.4835299" />
+      <geometry>
+        <box size="8.286828283797075 .19 .22" />
+      </geometry>
+      <material name="beam_2_4_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="beam_2_4">
+      <origin xyz="-7.0198852 -0.61416037 9.92" rpy="0 0 -1.4835299" />
+      <geometry>
+        <box size="8.286828283797075 .19 .22" />
+      </geometry>
+    </collision>
+    <visual name="post_2_0">
+      <origin xyz="-7.3744708 3.4387722 5.1" rpy="0 0 0" />
+      <geometry>
+        <box size="0.23 0.23 10.2" />
+      </geometry>
+      <material name="post_2_0_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="post_2_0">
+      <origin xyz="-7.3744708 3.4387722 5.1" rpy="0 0 0" />
+      <geometry>
+        <box size="0.23 0.23 10.2" />
+      </geometry>
+    </collision>
+    <visual name="foot_2_0">
+      <origin xyz="-7.3744708 3.4387722 0.12" rpy="0 0 0" />
+      <geometry>
+        <box size="0.66 0.66 0.24" />
+      </geometry>
+      <material name="foot_2_0_paint">
+        <color rgba="0.53 0.52 0.47 1" />
+      </material>
+    </visual>
+    <collision name="foot_2_0">
+      <origin xyz="-7.3744708 3.4387722 0.12" rpy="0 0 0" />
+      <geometry>
+        <box size="0.66 0.66 0.24" />
+      </geometry>
+    </collision>
+    <visual name="post_2_1">
+      <origin xyz="-7.0198852 -0.61416037 5.1" rpy="0 0 0" />
+      <geometry>
+        <box size="0.23 0.23 10.2" />
+      </geometry>
+      <material name="post_2_1_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="post_2_1">
+      <origin xyz="-7.0198852 -0.61416037 5.1" rpy="0 0 0" />
+      <geometry>
+        <box size="0.23 0.23 10.2" />
+      </geometry>
+    </collision>
+    <visual name="foot_2_1">
+      <origin xyz="-7.0198852 -0.61416037 0.12" rpy="0 0 0" />
+      <geometry>
+        <box size="0.66 0.66 0.24" />
+      </geometry>
+      <material name="foot_2_1_paint">
+        <color rgba="0.53 0.52 0.47 1" />
+      </material>
+    </visual>
+    <collision name="foot_2_1">
+      <origin xyz="-7.0198852 -0.61416037 0.12" rpy="0 0 0" />
+      <geometry>
+        <box size="0.66 0.66 0.24" />
+      </geometry>
+    </collision>
+    <visual name="deck_2">
+      <origin xyz="-7.0198852 -0.61416037 3.77" rpy="0 0 -1.4835299" />
+      <geometry>
+        <box size="8.136828283797074 .66 .10" />
+      </geometry>
+      <material name="deck_2_paint">
+        <color rgba="0.28 0.36 0.39 1" />
+      </material>
+    </visual>
+    <collision name="deck_2">
+      <origin xyz="-7.0198852 -0.61416037 3.77" rpy="0 0 -1.4835299" />
+      <geometry>
+        <box size="8.136828283797074 .66 .10" />
+      </geometry>
+    </collision>
+    <visual name="rail_2_0.52">
+      <origin xyz="-7.0198852 -0.61416037 4.39" rpy="0 1.5707963 -1.4835299" />
+      <geometry>
+        <cylinder radius=".038" length="8.136828283797074" />
+      </geometry>
+      <material name="rail_2_0.52_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="rail_2_0.52">
+      <origin xyz="-7.0198852 -0.61416037 4.39" rpy="0 1.5707963 -1.4835299" />
+      <geometry>
+        <cylinder radius=".038" length="8.136828283797074" />
+      </geometry>
+    </collision>
+    <visual name="rail_2_1.04">
+      <origin xyz="-7.0198852 -0.61416037 4.91" rpy="0 1.5707963 -1.4835299" />
+      <geometry>
+        <cylinder radius=".038" length="8.136828283797074" />
+      </geometry>
+      <material name="rail_2_1.04_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="rail_2_1.04">
+      <origin xyz="-7.0198852 -0.61416037 4.91" rpy="0 1.5707963 -1.4835299" />
+      <geometry>
+        <cylinder radius=".038" length="8.136828283797074" />
+      </geometry>
+    </collision>
+    <visual name="rail_post_2_0">
+      <origin xyz="-7.3744708 3.4387722 4.39" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.038" length="1.04" />
+      </geometry>
+      <material name="rail_post_2_0_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="rail_post_2_0">
+      <origin xyz="-7.3744708 3.4387722 4.39" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.038" length="1.04" />
+      </geometry>
+    </collision>
+    <visual name="rail_post_2_1">
+      <origin xyz="-7.0198852 -0.61416037 4.39" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.038" length="1.04" />
+      </geometry>
+      <material name="rail_post_2_1_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="rail_post_2_1">
+      <origin xyz="-7.0198852 -0.61416037 4.39" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.038" length="1.04" />
+      </geometry>
+    </collision>
+    <visual name="beam_3_0">
+      <origin xyz="-2.9780641 -6.3864791 2.07" rpy="0 0 -0.43633231" />
+      <geometry>
+        <box size="8.28682828379707 .19 .22" />
+      </geometry>
+      <material name="beam_3_0_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="beam_3_0">
+      <origin xyz="-2.9780641 -6.3864791 2.07" rpy="0 0 -0.43633231" />
+      <geometry>
+        <box size="8.28682828379707 .19 .22" />
+      </geometry>
+    </collision>
+    <visual name="beam_3_1">
+      <origin xyz="-2.9780641 -6.3864791 3.87" rpy="0 0 -0.43633231" />
+      <geometry>
+        <box size="8.28682828379707 .19 .22" />
+      </geometry>
+      <material name="beam_3_1_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="beam_3_1">
+      <origin xyz="-2.9780641 -6.3864791 3.87" rpy="0 0 -0.43633231" />
+      <geometry>
+        <box size="8.28682828379707 .19 .22" />
+      </geometry>
+    </collision>
+    <visual name="beam_3_2">
+      <origin xyz="-2.9780641 -6.3864791 6.03" rpy="0 0 -0.43633231" />
+      <geometry>
+        <box size="8.28682828379707 .19 .22" />
+      </geometry>
+      <material name="beam_3_2_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="beam_3_2">
+      <origin xyz="-2.9780641 -6.3864791 6.03" rpy="0 0 -0.43633231" />
+      <geometry>
+        <box size="8.28682828379707 .19 .22" />
+      </geometry>
+    </collision>
+    <visual name="beam_3_3">
+      <origin xyz="-2.9780641 -6.3864791 7.83" rpy="0 0 -0.43633231" />
+      <geometry>
+        <box size="8.28682828379707 .19 .22" />
+      </geometry>
+      <material name="beam_3_3_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="beam_3_3">
+      <origin xyz="-2.9780641 -6.3864791 7.83" rpy="0 0 -0.43633231" />
+      <geometry>
+        <box size="8.28682828379707 .19 .22" />
+      </geometry>
+    </collision>
+    <visual name="beam_3_4">
+      <origin xyz="-2.9780641 -6.3864791 9.92" rpy="0 0 -0.43633231" />
+      <geometry>
+        <box size="8.28682828379707 .19 .22" />
+      </geometry>
+      <material name="beam_3_4_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="beam_3_4">
+      <origin xyz="-2.9780641 -6.3864791 9.92" rpy="0 0 -0.43633231" />
+      <geometry>
+        <box size="8.28682828379707 .19 .22" />
+      </geometry>
+    </collision>
+    <visual name="post_3_0">
+      <origin xyz="-6.6652995 -4.667093 5.1" rpy="0 0 0" />
+      <geometry>
+        <box size="0.23 0.23 10.2" />
+      </geometry>
+      <material name="post_3_0_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="post_3_0">
+      <origin xyz="-6.6652995 -4.667093 5.1" rpy="0 0 0" />
+      <geometry>
+        <box size="0.23 0.23 10.2" />
+      </geometry>
+    </collision>
+    <visual name="foot_3_0">
+      <origin xyz="-6.6652995 -4.667093 0.12" rpy="0 0 0" />
+      <geometry>
+        <box size="0.66 0.66 0.24" />
+      </geometry>
+      <material name="foot_3_0_paint">
+        <color rgba="0.53 0.52 0.47 1" />
+      </material>
+    </visual>
+    <collision name="foot_3_0">
+      <origin xyz="-6.6652995 -4.667093 0.12" rpy="0 0 0" />
+      <geometry>
+        <box size="0.66 0.66 0.24" />
+      </geometry>
+    </collision>
+    <visual name="post_3_1">
+      <origin xyz="-2.9780641 -6.3864791 5.1" rpy="0 0 0" />
+      <geometry>
+        <box size="0.23 0.23 10.2" />
+      </geometry>
+      <material name="post_3_1_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="post_3_1">
+      <origin xyz="-2.9780641 -6.3864791 5.1" rpy="0 0 0" />
+      <geometry>
+        <box size="0.23 0.23 10.2" />
+      </geometry>
+    </collision>
+    <visual name="foot_3_1">
+      <origin xyz="-2.9780641 -6.3864791 0.12" rpy="0 0 0" />
+      <geometry>
+        <box size="0.66 0.66 0.24" />
+      </geometry>
+      <material name="foot_3_1_paint">
+        <color rgba="0.53 0.52 0.47 1" />
+      </material>
+    </visual>
+    <collision name="foot_3_1">
+      <origin xyz="-2.9780641 -6.3864791 0.12" rpy="0 0 0" />
+      <geometry>
+        <box size="0.66 0.66 0.24" />
+      </geometry>
+    </collision>
+    <visual name="deck_3">
+      <origin xyz="-2.9780641 -6.3864791 3.77" rpy="0 0 -0.43633231" />
+      <geometry>
+        <box size="8.136828283797069 .66 .10" />
+      </geometry>
+      <material name="deck_3_paint">
+        <color rgba="0.28 0.36 0.39 1" />
+      </material>
+    </visual>
+    <collision name="deck_3">
+      <origin xyz="-2.9780641 -6.3864791 3.77" rpy="0 0 -0.43633231" />
+      <geometry>
+        <box size="8.136828283797069 .66 .10" />
+      </geometry>
+    </collision>
+    <visual name="rail_3_0.52">
+      <origin xyz="-2.9780641 -6.3864791 4.39" rpy="0 1.5707963 -0.43633231" />
+      <geometry>
+        <cylinder radius=".038" length="8.136828283797069" />
+      </geometry>
+      <material name="rail_3_0.52_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="rail_3_0.52">
+      <origin xyz="-2.9780641 -6.3864791 4.39" rpy="0 1.5707963 -0.43633231" />
+      <geometry>
+        <cylinder radius=".038" length="8.136828283797069" />
+      </geometry>
+    </collision>
+    <visual name="rail_3_1.04">
+      <origin xyz="-2.9780641 -6.3864791 4.91" rpy="0 1.5707963 -0.43633231" />
+      <geometry>
+        <cylinder radius=".038" length="8.136828283797069" />
+      </geometry>
+      <material name="rail_3_1.04_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="rail_3_1.04">
+      <origin xyz="-2.9780641 -6.3864791 4.91" rpy="0 1.5707963 -0.43633231" />
+      <geometry>
+        <cylinder radius=".038" length="8.136828283797069" />
+      </geometry>
+    </collision>
+    <visual name="rail_post_3_0">
+      <origin xyz="-6.6652995 -4.667093 4.39" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.038" length="1.04" />
+      </geometry>
+      <material name="rail_post_3_0_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="rail_post_3_0">
+      <origin xyz="-6.6652995 -4.667093 4.39" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.038" length="1.04" />
+      </geometry>
+    </collision>
+    <visual name="rail_post_3_1">
+      <origin xyz="-2.9780641 -6.3864791 4.39" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.038" length="1.04" />
+      </geometry>
+      <material name="rail_post_3_1_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="rail_post_3_1">
+      <origin xyz="-2.9780641 -6.3864791 4.39" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.038" length="1.04" />
+      </geometry>
+    </collision>
+    <visual name="beam_4_0">
+      <origin xyz="4.0418211 -5.7723187 2.07" rpy="0 0 0.61086524" />
+      <geometry>
+        <box size="8.286828283797076 .19 .22" />
+      </geometry>
+      <material name="beam_4_0_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="beam_4_0">
+      <origin xyz="4.0418211 -5.7723187 2.07" rpy="0 0 0.61086524" />
+      <geometry>
+        <box size="8.286828283797076 .19 .22" />
+      </geometry>
+    </collision>
+    <visual name="beam_4_1">
+      <origin xyz="4.0418211 -5.7723187 3.87" rpy="0 0 0.61086524" />
+      <geometry>
+        <box size="8.286828283797076 .19 .22" />
+      </geometry>
+      <material name="beam_4_1_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="beam_4_1">
+      <origin xyz="4.0418211 -5.7723187 3.87" rpy="0 0 0.61086524" />
+      <geometry>
+        <box size="8.286828283797076 .19 .22" />
+      </geometry>
+    </collision>
+    <visual name="beam_4_2">
+      <origin xyz="4.0418211 -5.7723187 6.03" rpy="0 0 0.61086524" />
+      <geometry>
+        <box size="8.286828283797076 .19 .22" />
+      </geometry>
+      <material name="beam_4_2_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="beam_4_2">
+      <origin xyz="4.0418211 -5.7723187 6.03" rpy="0 0 0.61086524" />
+      <geometry>
+        <box size="8.286828283797076 .19 .22" />
+      </geometry>
+    </collision>
+    <visual name="beam_4_3">
+      <origin xyz="4.0418211 -5.7723187 7.83" rpy="0 0 0.61086524" />
+      <geometry>
+        <box size="8.286828283797076 .19 .22" />
+      </geometry>
+      <material name="beam_4_3_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="beam_4_3">
+      <origin xyz="4.0418211 -5.7723187 7.83" rpy="0 0 0.61086524" />
+      <geometry>
+        <box size="8.286828283797076 .19 .22" />
+      </geometry>
+    </collision>
+    <visual name="beam_4_4">
+      <origin xyz="4.0418211 -5.7723187 9.92" rpy="0 0 0.61086524" />
+      <geometry>
+        <box size="8.286828283797076 .19 .22" />
+      </geometry>
+      <material name="beam_4_4_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="beam_4_4">
+      <origin xyz="4.0418211 -5.7723187 9.92" rpy="0 0 0.61086524" />
+      <geometry>
+        <box size="8.286828283797076 .19 .22" />
+      </geometry>
+    </collision>
+    <visual name="post_4_0">
+      <origin xyz="0.70917131 -8.1058652 5.1" rpy="0 0 0" />
+      <geometry>
+        <box size="0.23 0.23 10.2" />
+      </geometry>
+      <material name="post_4_0_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="post_4_0">
+      <origin xyz="0.70917131 -8.1058652 5.1" rpy="0 0 0" />
+      <geometry>
+        <box size="0.23 0.23 10.2" />
+      </geometry>
+    </collision>
+    <visual name="foot_4_0">
+      <origin xyz="0.70917131 -8.1058652 0.12" rpy="0 0 0" />
+      <geometry>
+        <box size="0.66 0.66 0.24" />
+      </geometry>
+      <material name="foot_4_0_paint">
+        <color rgba="0.53 0.52 0.47 1" />
+      </material>
+    </visual>
+    <collision name="foot_4_0">
+      <origin xyz="0.70917131 -8.1058652 0.12" rpy="0 0 0" />
+      <geometry>
+        <box size="0.66 0.66 0.24" />
+      </geometry>
+    </collision>
+    <visual name="post_4_1">
+      <origin xyz="4.0418211 -5.7723187 5.1" rpy="0 0 0" />
+      <geometry>
+        <box size="0.23 0.23 10.2" />
+      </geometry>
+      <material name="post_4_1_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="post_4_1">
+      <origin xyz="4.0418211 -5.7723187 5.1" rpy="0 0 0" />
+      <geometry>
+        <box size="0.23 0.23 10.2" />
+      </geometry>
+    </collision>
+    <visual name="foot_4_1">
+      <origin xyz="4.0418211 -5.7723187 0.12" rpy="0 0 0" />
+      <geometry>
+        <box size="0.66 0.66 0.24" />
+      </geometry>
+      <material name="foot_4_1_paint">
+        <color rgba="0.53 0.52 0.47 1" />
+      </material>
+    </visual>
+    <collision name="foot_4_1">
+      <origin xyz="4.0418211 -5.7723187 0.12" rpy="0 0 0" />
+      <geometry>
+        <box size="0.66 0.66 0.24" />
+      </geometry>
+    </collision>
+    <visual name="deck_4">
+      <origin xyz="4.0418211 -5.7723187 3.77" rpy="0 0 0.61086524" />
+      <geometry>
+        <box size="8.136828283797076 .66 .10" />
+      </geometry>
+      <material name="deck_4_paint">
+        <color rgba="0.28 0.36 0.39 1" />
+      </material>
+    </visual>
+    <collision name="deck_4">
+      <origin xyz="4.0418211 -5.7723187 3.77" rpy="0 0 0.61086524" />
+      <geometry>
+        <box size="8.136828283797076 .66 .10" />
+      </geometry>
+    </collision>
+    <visual name="rail_4_0.52">
+      <origin xyz="4.0418211 -5.7723187 4.39" rpy="0 1.5707963 0.61086524" />
+      <geometry>
+        <cylinder radius=".038" length="8.136828283797076" />
+      </geometry>
+      <material name="rail_4_0.52_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="rail_4_0.52">
+      <origin xyz="4.0418211 -5.7723187 4.39" rpy="0 1.5707963 0.61086524" />
+      <geometry>
+        <cylinder radius=".038" length="8.136828283797076" />
+      </geometry>
+    </collision>
+    <visual name="rail_4_1.04">
+      <origin xyz="4.0418211 -5.7723187 4.91" rpy="0 1.5707963 0.61086524" />
+      <geometry>
+        <cylinder radius=".038" length="8.136828283797076" />
+      </geometry>
+      <material name="rail_4_1.04_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="rail_4_1.04">
+      <origin xyz="4.0418211 -5.7723187 4.91" rpy="0 1.5707963 0.61086524" />
+      <geometry>
+        <cylinder radius=".038" length="8.136828283797076" />
+      </geometry>
+    </collision>
+    <visual name="rail_post_4_0">
+      <origin xyz="0.70917131 -8.1058652 4.39" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.038" length="1.04" />
+      </geometry>
+      <material name="rail_post_4_0_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="rail_post_4_0">
+      <origin xyz="0.70917131 -8.1058652 4.39" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.038" length="1.04" />
+      </geometry>
+    </collision>
+    <visual name="rail_post_4_1">
+      <origin xyz="4.0418211 -5.7723187 4.39" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.038" length="1.04" />
+      </geometry>
+      <material name="rail_post_4_1_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="rail_post_4_1">
+      <origin xyz="4.0418211 -5.7723187 4.39" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.038" length="1.04" />
+      </geometry>
+    </collision>
+    <visual name="beam_5_0">
+      <origin xyz="7.0198852 0.61416037 2.07" rpy="0 0 1.6580628" />
+      <geometry>
+        <box size="8.286828283797071 .19 .22" />
+      </geometry>
+      <material name="beam_5_0_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="beam_5_0">
+      <origin xyz="7.0198852 0.61416037 2.07" rpy="0 0 1.6580628" />
+      <geometry>
+        <box size="8.286828283797071 .19 .22" />
+      </geometry>
+    </collision>
+    <visual name="beam_5_1">
+      <origin xyz="7.0198852 0.61416037 3.87" rpy="0 0 1.6580628" />
+      <geometry>
+        <box size="8.286828283797071 .19 .22" />
+      </geometry>
+      <material name="beam_5_1_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="beam_5_1">
+      <origin xyz="7.0198852 0.61416037 3.87" rpy="0 0 1.6580628" />
+      <geometry>
+        <box size="8.286828283797071 .19 .22" />
+      </geometry>
+    </collision>
+    <visual name="beam_5_2">
+      <origin xyz="7.0198852 0.61416037 6.03" rpy="0 0 1.6580628" />
+      <geometry>
+        <box size="8.286828283797071 .19 .22" />
+      </geometry>
+      <material name="beam_5_2_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="beam_5_2">
+      <origin xyz="7.0198852 0.61416037 6.03" rpy="0 0 1.6580628" />
+      <geometry>
+        <box size="8.286828283797071 .19 .22" />
+      </geometry>
+    </collision>
+    <visual name="beam_5_3">
+      <origin xyz="7.0198852 0.61416037 7.83" rpy="0 0 1.6580628" />
+      <geometry>
+        <box size="8.286828283797071 .19 .22" />
+      </geometry>
+      <material name="beam_5_3_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="beam_5_3">
+      <origin xyz="7.0198852 0.61416037 7.83" rpy="0 0 1.6580628" />
+      <geometry>
+        <box size="8.286828283797071 .19 .22" />
+      </geometry>
+    </collision>
+    <visual name="beam_5_4">
+      <origin xyz="7.0198852 0.61416037 9.92" rpy="0 0 1.6580628" />
+      <geometry>
+        <box size="8.286828283797071 .19 .22" />
+      </geometry>
+      <material name="beam_5_4_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="beam_5_4">
+      <origin xyz="7.0198852 0.61416037 9.92" rpy="0 0 1.6580628" />
+      <geometry>
+        <box size="8.286828283797071 .19 .22" />
+      </geometry>
+    </collision>
+    <visual name="post_5_0">
+      <origin xyz="7.3744708 -3.4387722 5.1" rpy="0 0 0" />
+      <geometry>
+        <box size="0.23 0.23 10.2" />
+      </geometry>
+      <material name="post_5_0_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="post_5_0">
+      <origin xyz="7.3744708 -3.4387722 5.1" rpy="0 0 0" />
+      <geometry>
+        <box size="0.23 0.23 10.2" />
+      </geometry>
+    </collision>
+    <visual name="foot_5_0">
+      <origin xyz="7.3744708 -3.4387722 0.12" rpy="0 0 0" />
+      <geometry>
+        <box size="0.66 0.66 0.24" />
+      </geometry>
+      <material name="foot_5_0_paint">
+        <color rgba="0.53 0.52 0.47 1" />
+      </material>
+    </visual>
+    <collision name="foot_5_0">
+      <origin xyz="7.3744708 -3.4387722 0.12" rpy="0 0 0" />
+      <geometry>
+        <box size="0.66 0.66 0.24" />
+      </geometry>
+    </collision>
+    <visual name="post_5_1">
+      <origin xyz="7.0198852 0.61416037 5.1" rpy="0 0 0" />
+      <geometry>
+        <box size="0.23 0.23 10.2" />
+      </geometry>
+      <material name="post_5_1_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="post_5_1">
+      <origin xyz="7.0198852 0.61416037 5.1" rpy="0 0 0" />
+      <geometry>
+        <box size="0.23 0.23 10.2" />
+      </geometry>
+    </collision>
+    <visual name="foot_5_1">
+      <origin xyz="7.0198852 0.61416037 0.12" rpy="0 0 0" />
+      <geometry>
+        <box size="0.66 0.66 0.24" />
+      </geometry>
+      <material name="foot_5_1_paint">
+        <color rgba="0.53 0.52 0.47 1" />
+      </material>
+    </visual>
+    <collision name="foot_5_1">
+      <origin xyz="7.0198852 0.61416037 0.12" rpy="0 0 0" />
+      <geometry>
+        <box size="0.66 0.66 0.24" />
+      </geometry>
+    </collision>
+    <visual name="deck_5">
+      <origin xyz="7.0198852 0.61416037 3.77" rpy="0 0 1.6580628" />
+      <geometry>
+        <box size="8.13682828379707 .66 .10" />
+      </geometry>
+      <material name="deck_5_paint">
+        <color rgba="0.28 0.36 0.39 1" />
+      </material>
+    </visual>
+    <collision name="deck_5">
+      <origin xyz="7.0198852 0.61416037 3.77" rpy="0 0 1.6580628" />
+      <geometry>
+        <box size="8.13682828379707 .66 .10" />
+      </geometry>
+    </collision>
+    <visual name="rail_5_0.52">
+      <origin xyz="7.0198852 0.61416037 4.39" rpy="0 1.5707963 1.6580628" />
+      <geometry>
+        <cylinder radius=".038" length="8.13682828379707" />
+      </geometry>
+      <material name="rail_5_0.52_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="rail_5_0.52">
+      <origin xyz="7.0198852 0.61416037 4.39" rpy="0 1.5707963 1.6580628" />
+      <geometry>
+        <cylinder radius=".038" length="8.13682828379707" />
+      </geometry>
+    </collision>
+    <visual name="rail_5_1.04">
+      <origin xyz="7.0198852 0.61416037 4.91" rpy="0 1.5707963 1.6580628" />
+      <geometry>
+        <cylinder radius=".038" length="8.13682828379707" />
+      </geometry>
+      <material name="rail_5_1.04_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="rail_5_1.04">
+      <origin xyz="7.0198852 0.61416037 4.91" rpy="0 1.5707963 1.6580628" />
+      <geometry>
+        <cylinder radius=".038" length="8.13682828379707" />
+      </geometry>
+    </collision>
+    <visual name="rail_post_5_0">
+      <origin xyz="7.3744708 -3.4387722 4.39" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.038" length="1.04" />
+      </geometry>
+      <material name="rail_post_5_0_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="rail_post_5_0">
+      <origin xyz="7.3744708 -3.4387722 4.39" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.038" length="1.04" />
+      </geometry>
+    </collision>
+    <visual name="rail_post_5_1">
+      <origin xyz="7.0198852 0.61416037 4.39" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.038" length="1.04" />
+      </geometry>
+      <material name="rail_post_5_1_paint">
+        <color rgba="0.15 0.39 0.48 1" />
+      </material>
+    </visual>
+    <collision name="rail_post_5_1">
+      <origin xyz="7.0198852 0.61416037 4.39" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.038" length="1.04" />
+      </geometry>
+    </collision>
+  </link>
+</robot>

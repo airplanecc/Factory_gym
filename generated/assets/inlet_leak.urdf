@@ -1,0 +1,171 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="inlet_leak">
+  <link name="base">
+    <inertial>
+      <mass value="0.01" />
+      <inertia ixx="0.00001" iyy="0.00001" izz="0.00001" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="pool_0">
+      <origin xyz="-0.08 0.3 0.004" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="pool_0.obj" />
+      </geometry>
+      <material name="pool_0_paint">
+        <color rgba="0.15 0.24 0.27 1" />
+      </material>
+    </visual>
+    <visual name="pool_1">
+      <origin xyz="-0.08 0.3 0.007" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="pool_1.obj" />
+      </geometry>
+      <material name="pool_1_paint">
+        <color rgba="0.24 0.42 0.49 1" />
+      </material>
+    </visual>
+    <visual name="spot0">
+      <origin xyz="-0.83 -0.46 0.004" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.056" length="0.005" />
+      </geometry>
+      <material name="spot0_paint">
+        <color rgba="0.15 0.24 0.27 1" />
+      </material>
+    </visual>
+    <visual name="spot1">
+      <origin xyz="-0.94 0.22 0.004" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.082" length="0.005" />
+      </geometry>
+      <material name="spot1_paint">
+        <color rgba="0.15 0.24 0.27 1" />
+      </material>
+    </visual>
+    <visual name="spot2">
+      <origin xyz="-0.75 1.03 0.004" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.048" length="0.005" />
+      </geometry>
+      <material name="spot2_paint">
+        <color rgba="0.15 0.24 0.27 1" />
+      </material>
+    </visual>
+    <visual name="spot3">
+      <origin xyz="-0.84 1.14 0.004" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.032" length="0.005" />
+      </geometry>
+      <material name="spot3_paint">
+        <color rgba="0.15 0.24 0.27 1" />
+      </material>
+    </visual>
+    <visual name="spot4">
+      <origin xyz="-0.91 -0.58 0.004" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.029" length="0.005" />
+      </geometry>
+      <material name="spot4_paint">
+        <color rgba="0.15 0.24 0.27 1" />
+      </material>
+    </visual>
+    <visual name="spot5">
+      <origin xyz="-0.38 -0.94 0.004" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.058" length="0.005" />
+      </geometry>
+      <material name="spot5_paint">
+        <color rgba="0.15 0.24 0.27 1" />
+      </material>
+    </visual>
+    <visual name="drop0">
+      <origin xyz="0.53 0.42 0.35" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.021" />
+      </geometry>
+      <material name="drop0_paint">
+        <color rgba="0.69 0.86 0.87 1" />
+      </material>
+    </visual>
+    <visual name="drop1">
+      <origin xyz="0.53 0.42 0.22" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.021" />
+      </geometry>
+      <material name="drop1_paint">
+        <color rgba="0.69 0.86 0.87 1" />
+      </material>
+    </visual>
+    <visual name="drop2">
+      <origin xyz="0.53 0.42 0.1" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.021" />
+      </geometry>
+      <material name="drop2_paint">
+        <color rgba="0.69 0.86 0.87 1" />
+      </material>
+    </visual>
+    <visual name="jet">
+      <origin xyz="0.53 0.42 0.18" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.012" length="0.33" />
+      </geometry>
+      <material name="jet_paint">
+        <color rgba="0.24 0.42 0.49 1" />
+      </material>
+    </visual>
+    <visual name="glint0">
+      <origin xyz="-0.45 0.34 0.01" rpy="0 0 0" />
+      <geometry>
+        <box size="0.011 0.43 0.002" />
+      </geometry>
+      <material name="glint0_paint">
+        <color rgba="0.69 0.86 0.87 1" />
+      </material>
+    </visual>
+    <visual name="glint1">
+      <origin xyz="-0.51 0.21 0.01" rpy="0 0 0" />
+      <geometry>
+        <box size="0.011 0.23 0.002" />
+      </geometry>
+      <material name="glint1_paint">
+        <color rgba="0.69 0.86 0.87 1" />
+      </material>
+    </visual>
+    <visual name="glint2">
+      <origin xyz="-0.29 -0.34 0.01" rpy="0 0 0" />
+      <geometry>
+        <box size="0.011 0.28 0.002" />
+      </geometry>
+      <material name="glint2_paint">
+        <color rgba="0.69 0.86 0.87 1" />
+      </material>
+    </visual>
+    <visual name="glint3">
+      <origin xyz="0.04 0.83 0.01" rpy="0 0 0" />
+      <geometry>
+        <box size="0.011 0.2 0.002" />
+      </geometry>
+      <material name="glint3_paint">
+        <color rgba="0.69 0.86 0.87 1" />
+      </material>
+    </visual>
+    <visual name="glint4">
+      <origin xyz="-0.63 0.48 0.01" rpy="0 0 0" />
+      <geometry>
+        <box size="0.011 0.14 0.002" />
+      </geometry>
+      <material name="glint4_paint">
+        <color rgba="0.69 0.86 0.87 1" />
+      </material>
+    </visual>
+    <visual name="glint5">
+      <origin xyz="0.19 0.08 0.01" rpy="0 0 0" />
+      <geometry>
+        <box size="0.011 0.23 0.002" />
+      </geometry>
+      <material name="glint5_paint">
+        <color rgba="0.69 0.86 0.87 1" />
+      </material>
+    </visual>
+  </link>
+</robot>
